@@ -47,13 +47,32 @@ const GITHUB = 'https://github.com/WaelGhazel';
 /** Build a URL for a file in /public, with exactly one slash after the base path. */
 const asset = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
 
-/** Years since the given "YYYY-MM" start, rounded down to the nearest half year, e.g. "3.5+". */
-function yearsSince(start: string): string {
-  const [y, m] = start.split('-').map(Number);
-  const now = new Date();
-  const months = (now.getFullYear() - y) * 12 + (now.getMonth() + 1 - m);
-  const halfYears = Math.floor(months / 6) / 2;
-  return `${halfYears}+`;
+type Period = { start: string; end: string };
+
+/** Month index (year * 12 + month) for "YYYY-MM", or for the current month when empty. */
+function monthIndex(ym: string): number {
+  if (!ym) {
+    const now = new Date();
+    return now.getFullYear() * 12 + now.getMonth();
+  }
+  const [y, m] = ym.split('-').map(Number);
+  return y * 12 + (m - 1);
+}
+
+/** Total experience across all jobs (both months counted), rounded down to the half year, e.g. "3.5+". */
+function totalExperience(periods: Period[]): string {
+  const months = periods.reduce((sum, p) => sum + monthIndex(p.end) - monthIndex(p.start) + 1, 0);
+  return `${Math.floor(months / 6) / 2}+`;
+}
+
+/** "Jun 2023 – Present" / "Juin 2023 – aujourd’hui", built from the stored months. */
+function formatPeriod(p: Period, lang: 'en' | 'fr', present: string): string {
+  const fmt = (ym: string) => {
+    const [y, m] = ym.split('-').map(Number);
+    return new Date(y, m - 1, 1).toLocaleDateString(lang === 'en' ? 'en-GB' : 'fr-FR', { month: 'short', year: 'numeric' });
+  };
+  const text = `${fmt(p.start)} – ${p.end ? fmt(p.end) : present}`;
+  return text.charAt(0).toUpperCase() + text.slice(1);
 }
 
 const projectIcons: Record<string, ComponentType<{ size?: number; className?: string }>> = {
@@ -86,7 +105,7 @@ export default function App() {
 
   const content: Content = lang === 'en' ? enData : frData;
   const sectionIds = Object.keys(content.sidebar.nav);
-  const years = yearsSince(content.experienceStart);
+  const years = totalExperience(content.experience.items);
   const { publication } = content.research;
 
   const toggleLanguage = () => setLang(prev => (prev === 'en' ? 'fr' : 'en'));
@@ -354,7 +373,9 @@ export default function App() {
               {content.experience.items.map((item, idx) => (
                 <div key={idx} className="relative pl-8 border-l border-border-glass">
                   <div className="absolute -left-[5px] top-2 h-2 w-2 rounded-full bg-accent" />
-                  <span className="text-xs font-bold uppercase tracking-widest text-text-dim">{item.date}</span>
+                  <span className="text-xs font-bold uppercase tracking-widest text-text-dim">
+                    {formatPeriod(item, lang, content.experience.present)}
+                  </span>
                   <h3 className="text-xl font-bold mt-2">{item.title}</h3>
                   <p className="text-accent font-medium mt-1">{item.company}</p>
                   <ul className="mt-4 space-y-2 text-text-dim leading-relaxed">
