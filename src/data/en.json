@@ -3,7 +3,6 @@
     "badge": "Open to new opportunities",
     "downloadCv": "Download CV",
     "contactMe": "Contact me",
-    "cvFile": "CV/WaelGhazelEnglish.pdf",
     "seePublication": "See publication",
     "viewCode": "View on GitHub",
     "seeResearch": "See research",
@@ -14,7 +13,74 @@
     "menu": "Open menu",
     "closeMenu": "Close menu",
     "switchLang": "Voir le site en français",
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "readCaseStudy": "Read case study",
+    "context": "Context",
+    "problem": "Problem",
+    "built": "What I built",
+    "role": "My role",
+    "howItWorks": "How it works",
+    "stack": "Stack",
+    "links": "Links",
+    "nextProject": "Next project",
+    "allProjects": "All projects",
+    "fullResearch": "Full research page",
+    "talks": "Talks",
+    "talkText": "Presented at CDVE 2026, Lüneburg, Germany, September 2026.",
+    "bibtex": "BibTeX",
+    "privateArea": "Private area",
+    "backHome": "Back to home",
+    "backToTop": "Back to top",
+    "notFoundTitle": "Page not found",
+    "notFoundText": "This page doesn’t exist. It may have moved.",
+    "sectionLink": "Link to this section",
+    "type": "Type",
+    "year": "Year",
+    "cv": {
+      "title": "Download my CV",
+      "intro": "My CV is shared on request. Enter the passcode I sent you, or request it below.",
+      "unlock": "Unlock and download",
+      "request": "Request the CV",
+      "close": "Close",
+      "noAccess": "This passcode doesn’t include the CV. Ask me for access."
+    },
+    "vault": {
+      "title": "Private area",
+      "intro": "My CV, academic records and recommendation letters are shared on request. Enter the passcode I sent you, or request access below.",
+      "passcode": "Passcode",
+      "unlock": "Unlock",
+      "unlocking": "Unlocking…",
+      "wrong": "Wrong passcode",
+      "request": "Request access",
+      "lock": "Lock",
+      "download": "Download",
+      "notReady": "The private area is not open yet. Please request access by email.",
+      "openDoc": "Select a document",
+      "loadError": "This document could not be opened.",
+      "groups": {
+        "cv": "CV & cover letters",
+        "academic": "Academic records: diplomas, transcripts, English translations",
+        "letters": "Recommendation letters"
+      },
+      "moreTitle": "Also available on request",
+      "addPasscode": "Have another passcode?",
+      "nothingNew": "This passcode doesn’t open anything new.",
+      "tooMany": "Too many attempts. Please wait 15 minutes."
+    },
+    "request": {
+      "title": "Request access",
+      "intro": "Tell me who you are and what you need. I’ll reply by email with a passcode.",
+      "name": "Your name",
+      "email": "Email",
+      "org": "Company or institution",
+      "groups": "What would you like to see?",
+      "message": "Message (optional)",
+      "send": "Send request",
+      "sending": "Sending…",
+      "sent": "Thank you, your request was sent. I’ll reply by email.",
+      "error": "The request could not be sent. Please email me instead.",
+      "pickOne": "Choose at least one."
+    }
   },
   "hero": {
     "name": "Wael Ghazel",
@@ -175,7 +241,26 @@
         ],
         "link": "",
         "linkKind": "",
-        "icon": "doc"
+        "icon": "doc",
+        "slug": "document-ai",
+        "year": "2023 – present",
+        "context": "An enterprise ECM platform processes high volumes of business documents for large French organizations in banking, rail and public transport. Every document has to be read, classified and indexed before it can enter a workflow.",
+        "problem": "Indexing unstructured documents by hand is slow and error-prone, and it does not scale with volume. Fixed templates break as soon as a layout changes.",
+        "built": [
+          "OCR-based tools that extract text and key fields from incoming documents",
+          "LLM-assisted extraction workflows that turn unstructured content into structured, validated data",
+          "AI modules plugged into ECM workflows for automatic classification and indexing",
+          "C# automation tools and REST API integrations between client systems and the platform"
+        ],
+        "role": "Business analysis with the client (requirements, specifications, effort estimates), development of the C# tools and integrations, configuration of the workflows, testing, release validation and production support.",
+        "flow": [
+          "Incoming documents",
+          "OCR",
+          "LLM extraction",
+          "Business rules & validation",
+          "Indexing in the ECM workflow"
+        ],
+        "paper": ""
       },
       {
         "title": "AE-RAE: zero-day attack detection",
@@ -186,9 +271,27 @@
           "Reinforcement Learning",
           "Cybersecurity"
         ],
-        "link": "https://doi.org/10.1007/978-3-032-37966-5_8",
-        "linkKind": "publication",
-        "icon": "shield"
+        "link": "",
+        "linkKind": "",
+        "icon": "shield",
+        "slug": "ae-rae",
+        "year": "2025 – 2026",
+        "context": "Cloud of Things systems connect large numbers of heterogeneous IoT devices to cloud services, which widens the attack surface.",
+        "problem": "Signature-based intrusion detection only recognizes attacks it has already seen. Zero-day attacks pass through unnoticed.",
+        "built": [
+          "AE-RAE, a hybrid model combining Autoencoders and Reinforced Autoencoders",
+          "Identification of both known attacks and zero-day attacks in one model",
+          "Experimental evaluation on Cloud of Things network traffic",
+          "Paper published in Springer LNCS (CDVE 2026) and presented at the conference"
+        ],
+        "role": "PhD research at CRISTAL Lab (ENSI): model design, implementation, experiments and paper writing, as first author.",
+        "flow": [
+          "CoT network traffic",
+          "Preprocessing",
+          "AE-RAE hybrid model",
+          "Known attack / zero-day / normal"
+        ],
+        "paper": "https://doi.org/10.1007/978-3-032-37966-5_8"
       },
       {
         "title": "TalentParse",
@@ -202,7 +305,26 @@
         ],
         "link": "https://github.com/WaelGhazel/TalentParse",
         "linkKind": "github",
-        "icon": "cv"
+        "icon": "cv",
+        "slug": "talentparse",
+        "year": "Personal project",
+        "context": "Recruiters spend a lot of time reading CVs that come in many formats, often as scanned PDFs.",
+        "problem": "Pulling the same key information out of every CV and comparing candidates fairly is repetitive manual work.",
+        "built": [
+          "OCR step that reads CVs, including scanned files",
+          "Information extraction with Gemma 3 running locally through Ollama",
+          "Scoring and matching of candidates against the role",
+          "Web interface to upload CVs and review the ranked results"
+        ],
+        "role": "Solo project: design, development and local LLM setup.",
+        "flow": [
+          "Uploaded CVs",
+          "OCR",
+          "Gemma 3 extraction (Ollama)",
+          "Scoring & matching",
+          "Ranked candidates"
+        ],
+        "paper": ""
       },
       {
         "title": "Workflow BI dashboards",
@@ -215,7 +337,25 @@
         ],
         "link": "",
         "linkKind": "",
-        "icon": "bi"
+        "icon": "bi",
+        "slug": "workflow-bi-dashboards",
+        "year": "2023 – present",
+        "context": "Large corporate clients of an enterprise ECM platform need to see how their document workflows perform day to day.",
+        "problem": "Without dashboards, teams had no shared view of document flows, bottlenecks or system usage.",
+        "built": [
+          "Power BI dashboards tracking document flows and workflow performance",
+          "System usage monitoring for operations teams",
+          "SQL data preparation from the platform's databases",
+          "KPI definitions agreed with the business teams"
+        ],
+        "role": "KPI design with the client, SQL data preparation, dashboard design and delivery.",
+        "flow": [
+          "ECM databases",
+          "SQL extraction",
+          "Data model & KPIs",
+          "Power BI dashboards"
+        ],
+        "paper": ""
       },
       {
         "title": "Data warehouse & BI platform",
@@ -229,7 +369,26 @@
         ],
         "link": "",
         "linkKind": "",
-        "icon": "dw"
+        "icon": "dw",
+        "slug": "data-warehouse-bi-platform",
+        "year": "2022 (internship)",
+        "context": "MEDIANET, a digital services company in Tunisia, ran its projects across several project management systems.",
+        "problem": "Project data was spread across tools, so performance and profitability could not be followed in one place.",
+        "built": [
+          "Data warehouse centralizing data from several project management systems",
+          "Python ETL pipelines to extract, clean and load heterogeneous data",
+          "BI dashboards on project performance, profitability and progress",
+          "Django web platform giving project teams access to the dashboards"
+        ],
+        "role": "End-to-end delivery as BI intern: modelling, ETL, dashboards and the web platform.",
+        "flow": [
+          "Project management tools",
+          "Python ETL",
+          "Data warehouse",
+          "BI dashboards",
+          "Django platform"
+        ],
+        "paper": ""
       },
       {
         "title": "Multi-agent security simulation",
@@ -240,9 +399,27 @@
           "Anomaly detection",
           "Cloud of Things"
         ],
-        "link": "#research",
-        "linkKind": "research",
-        "icon": "agents"
+        "link": "",
+        "linkKind": "",
+        "icon": "agents",
+        "slug": "multi-agent-security",
+        "year": "Ongoing",
+        "context": "A single detection model sees only part of a distributed Cloud of Things system.",
+        "problem": "Security needs to adapt across many devices and edges, and must keep working when some components are wrong or compromised.",
+        "built": [
+          "Immune-inspired multi-agent security architecture for Cloud of Things",
+          "Agents that build on the AE-RAE detection model",
+          "Coordination between agents to reach a shared decision",
+          "Simulation environment to evaluate the architecture"
+        ],
+        "role": "PhD research at CRISTAL Lab (ENSI). Manuscript in preparation.",
+        "flow": [
+          "Edge agents",
+          "AE-RAE detection",
+          "Agent coordination",
+          "Shared decision & response"
+        ],
+        "paper": ""
       }
     ]
   },

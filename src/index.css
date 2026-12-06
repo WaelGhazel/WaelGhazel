@@ -8,6 +8,8 @@
   --color-bg-dark: #050505;
   --color-surface: #111111;
   --color-accent: #e74a3b;
+  /* Slightly deeper red behind white text, for WCAG AA contrast (4.6:1). */
+  --color-accent-solid: #d63c2e;
   --color-accent-glow: rgba(231, 74, 59, 0.15);
   --color-text-dim: #888888;
   --color-border-glass: rgba(255, 255, 255, 0.05);
@@ -21,6 +23,22 @@
   h1, h2, h3, h4 {
     @apply font-display tracking-tight;
   }
+
+  /* Visible keyboard focus on every interactive element. */
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
 }
 
 @layer components {
@@ -29,7 +47,7 @@
   }
 
   .nav-link-modern {
-    @apply flex items-center gap-3 py-3 px-4 rounded-xl text-text-dim transition-all duration-300 hover:bg-white/5 hover:text-white;
+    @apply flex items-center gap-3 py-3 px-4 rounded-xl border border-transparent text-text-dim transition-colors duration-300 hover:bg-white/5 hover:text-white;
   }
 
   .nav-link-modern.active {
@@ -50,7 +68,7 @@
   }
 
   .btn-primary {
-    @apply px-8 py-3 rounded-full bg-accent text-white font-bold transition-all hover:scale-105 hover:shadow-[0_0_20px_rgba(231,74,59,0.4)] active:scale-95;
+    @apply px-8 py-3 rounded-full bg-accent-solid text-white font-bold transition-all hover:scale-105 hover:shadow-[0_0_20px_rgba(231,74,59,0.4)] active:scale-95;
   }
 }
 
@@ -81,3 +99,61 @@
   pointer-events: none;
 }
 
+
+
+/* Print: black on white, no navigation, full width. */
+@media print {
+  @page {
+    margin: 1.5cm;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  main {
+    margin-left: 0 !important;
+  }
+
+  * {
+    color: #000 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  .glass-card,
+  .badge {
+    border-color: #ccc !important;
+  }
+
+  /* Sections that never scrolled into view are still at the animation's start state. */
+  [style*='opacity'],
+  [style*='transform'] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .glass-card,
+  li {
+    break-inside: avoid;
+  }
+
+  section {
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+    min-height: 0 !important;
+  }
+
+  a[href^='http']::after {
+    content: ' (' attr(href) ')';
+    font-size: 0.8em;
+    word-break: break-all;
+  }
+}

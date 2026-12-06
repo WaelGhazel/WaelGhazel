@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Private area · Access</title>
+<style>
+  :root { --bg:#050505; --card:#111; --line:rgba(255,255,255,.1); --dim:#9a9a9a; --accent:#e74a3b; --solid:#d63c2e; --ok:#3ecf8e; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:#fff; font:16px/1.5 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 28px; margin: 8px 0 4px; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .12em; color: var(--dim); margin: 32px 0 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+  label { display:block; font-size: 13px; color: var(--dim); margin: 12px 0 6px; }
+  input[type=text], input[type=password], select { width:100%; min-height:48px; border-radius:12px; border:1px solid rgba(255,255,255,.18); background:#0b0b0b; color:#fff; padding:0 14px; font-size:16px; }
+  input:focus, select:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  button { min-height:44px; border:0; border-radius:999px; padding:0 18px; font-weight:700; font-size:15px; cursor:pointer; }
+  .primary { background: var(--solid); color:#fff; width:100%; margin-top:16px; min-height:50px; }
+  .ghost { background: transparent; color:#fff; border:1px solid rgba(255,255,255,.25); }
+  .danger { background: transparent; color: var(--accent); border:1px solid rgba(231,74,59,.5); }
+  .row { display:flex; gap:8px; flex-wrap:wrap; }
+  .checks label { display:flex; align-items:center; gap:10px; color:#fff; font-size:16px; margin:8px 0; min-height:40px; }
+  .checks input { width:22px; height:22px; accent-color: var(--accent); }
+  .muted { color: var(--dim); font-size: 14px; }
+  .err { color: var(--accent); min-height: 22px; font-size: 14px; margin-top: 8px; }
+  .ok { color: #4ade80; font-size: 14px; margin-top: 8px; font-weight: 600; }
+  .code { font: 700 22px/1.3 ui-monospace, SFMono-Regular, Menlo, monospace; word-break: break-all; color: var(--ok); margin: 6px 0 12px; }
+  textarea { width:100%; min-height:150px; border-radius:12px; border:1px solid var(--line); background:#0b0b0b; color:#ddd; padding:12px; font: 14px/1.5 system-ui, sans-serif; }
+  .item { border-top: 1px solid var(--line); padding: 14px 0; }
+  .item:first-child { border-top: 0; padding-top: 0; }
+  .tags { display:flex; gap:6px; flex-wrap:wrap; margin:6px 0; }
+  .tag { font-size: 12px; border:1px solid var(--line); border-radius:999px; padding:2px 10px; color:#ddd; }
+  .status { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; }
+  .live { color: var(--ok); } .off { color: var(--accent); }
+  .top { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+  .req-msg { white-space: pre-wrap; background:#0b0b0b; border:1px solid var(--line); border-radius:10px; padding:10px; margin:8px 0; font-size:14px; color:#ddd; }
+  .badge { background: var(--solid); color:#fff; border-radius:999px; padding:0 8px; font-size:12px; margin-left:6px; }
+  a { color: #fff; }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <h1>Private area access</h1>
+    <a id="logout" class="muted" href="/cdn-cgi/access/logout" hidden>Sign out</a>
+  </div>
+  <p class="muted" id="who">Grant or refuse requests, create passcodes, revoke them any time.</p>
+
+  <section id="login" class="card" hidden>
+    <p>You are not signed in. This page is protected by Cloudflare Access: reload it and sign in with your email.</p>
+    <button class="primary" type="button" onclick="location.reload()">Reload</button>
+  </section>
+
+  <div id="app" hidden>
+    <p id="mailOff" class="err" hidden>Automatic emails are off (Gmail app password not set). Use the Copy / Email buttons after granting.</p>
+    <h2>Requests <span id="pending" class="badge" hidden></span></h2>
+    <section class="card" id="requests"><p class="muted">Loading…</p></section>
+
+    <h2>New passcode</h2>
+    <section class="card">
+      <form id="createForm">
+        <label for="label">Who is it for?</label>
+        <input id="label" type="text" placeholder="e.g. Tecnun PhD committee" maxlength="80" required />
+        <label>What can they open?</label>
+        <div class="checks" id="groups"></div>
+        <label for="days">Expires after</label>
+        <select id="days">
+          <option value="7">7 days</option>
+          <option value="30" selected>30 days</option>
+          <option value="90">90 days</option>
+          <option value="365">1 year</option>
+          <option value="0">Never</option>
+        </select>
+        <button class="primary" type="submit">Create passcode</button>
+        <div id="createErr" class="err" role="status"></div>
+      </form>
+      <div id="created" hidden>
+        <p id="sentNote" role="status" hidden></p>
+        <h2 style="margin-top:20px">Passcode (shown only now)</h2>
+        <div class="code" id="newCode"></div>
+        <div class="row">
+          <button class="ghost" id="copyCode" type="button">Copy passcode</button>
+          <button class="ghost" id="copyMsg" type="button">Copy message</button>
+          <button class="ghost" id="shareMsg" type="button" hidden>Share…</button>
+          <a id="mailCode" class="ghost" style="display:none;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.25);text-decoration:none;font-weight:700">Email it to them</a>
+        </div>
+        <label for="msg">Ready-to-send message</label>
+        <textarea id="msg" readonly></textarea>
+      </div>
+    </section>
+
+    <h2>Passcodes</h2>
+    <section class="card" id="list"><p class="muted">Loading…</p></section>
+  </div>
+</main>
+
+<script>
+  const GROUP_LABELS = { cv: 'CV & cover letters', academic: 'Academic records', letters: 'Recommendation letters' };
+  const $ = id => document.getElementById(id);
+  let counts = {};
+  let mailOn = false;
+
+  async function api(path, opts = {}) {
+    const res = await fetch(path, { ...opts, headers: { 'Content-Type': 'application/json', ...(opts.headers || {}) }, credentials: 'same-origin' });
+    const data = await res.json().catch(() => ({}));
+    if (res.status === 401) { show(false); throw new Error('Not signed in.'); }
+    if (!res.ok) throw new Error('Error: ' + (data.error || res.status));
+    return data;
+  }
+
+  function show(signedIn) {
+    $('login').hidden = signedIn;
+    $('app').hidden = !signedIn;
+    $('logout').hidden = !signedIn;
+  }
+
+  const fmt = t => t ? new Date(t).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+  const ago = t => {
+    if (!t) return 'never used';
+    const m = Math.round((Date.now() - t) / 60000);
+    if (m < 60) return `used ${m} min ago`;
+    if (m < 1440) return `used ${Math.round(m / 60)} h ago`;
+    return `used ${fmt(t)}`;
+  };
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const checks = (name, selected) => Object.entries(GROUP_LABELS).map(([g, l]) =>
+    `<label><input type="checkbox" name="${name}" value="${g}" ${selected.includes(g) ? 'checked' : ''}/> ${l} <span class="muted">(${counts[g] ?? 0})</span></label>`).join('');
+
+  function refuseMessage(lang) {
+    return lang === 'fr'
+      ? `Bonjour,\n\nMerci pour votre intérêt et votre demande. Je ne suis malheureusement pas en mesure de partager ces documents pour le moment. N’hésitez pas à me contacter directement si vous souhaitez en discuter.\n\nBien cordialement,\nWael Ghazel`
+      : `Hello,\n\nThank you for your interest and your request. Unfortunately I can’t share these documents at the moment. Feel free to contact me directly if you would like to discuss it.\n\nBest regards,\nWael Ghazel`;
+  }
+  const mailto = (to, subject, body) => `mailto:${encodeURIComponent(to)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+  // emailed: true (sent automatically), false (sending failed or is off), undefined (manual passcode)
+  function showCreated(code, message, { email = '', subject = '', emailed } = {}) {
+    $('newCode').textContent = code;
+    $('msg').value = message;
+    $('created').hidden = false;
+    $('sentNote').hidden = emailed === undefined;
+    $('sentNote').className = emailed ? 'ok' : 'err';
+    $('sentNote').textContent = emailed ? `✓ Emailed to ${email} from your Gmail. Nothing else to do.` : `Couldn't email ${email} automatically. Send the message below yourself.`;
+    $('mailCode').style.display = email && !emailed ? 'inline-flex' : 'none';
+    if (email) $('mailCode').href = mailto(email, subject, message);
+    $('created').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function renderRequests(requests) {
+    const pending = requests.filter(r => r.status === 'pending');
+    $('pending').hidden = !pending.length;
+    $('pending').textContent = pending.length;
+    $('requests').innerHTML = requests.length ? requests.map(r => {
+      const head = `<div class="top"><strong>${esc(r.name)}${r.org ? ` · ${esc(r.org)}` : ''}</strong><span class="status ${r.status === 'granted' ? 'live' : r.status === 'refused' ? 'off' : ''}">${r.status}</span></div>
+        <div class="muted"><a href="mailto:${esc(r.email)}">${esc(r.email)}</a> · ${fmt(r.created)} · ${r.lang.toUpperCase()}</div>
+        <div class="tags">${r.groups.map(g => `<span class="tag">${GROUP_LABELS[g]}</span>`).join('')}</div>
+        ${r.message ? `<div class="req-msg">${esc(r.message)}</div>` : ''}`;
+      if (r.status !== 'pending') {
+        return `<div class="item">${head}
+          <div class="row" style="margin-top:8px">
+            ${r.status === 'granted' ? `<span class="muted">${r.emailed ? '✓ passcode emailed' : 'passcode not emailed'}</span>` : ''}
+            ${r.status === 'refused' ? `<a class="ghost" style="display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.25);text-decoration:none" href="${mailto(r.email, r.lang === 'fr' ? 'Votre demande d’accès' : 'Your access request', refuseMessage(r.lang))}">Email a reply</a>` : ''}
+            <button class="ghost" data-req="delete" data-id="${r.id}">Delete</button>
+          </div></div>`;
+      }
+      return `<div class="item" data-item="${r.id}">${head}
+        <div class="checks">${checks('g-' + r.id, r.groups)}</div>
+        <label>Expires after</label>
+        <select data-days="${r.id}"><option value="7">7 days</option><option value="30" selected>30 days</option><option value="90">90 days</option><option value="0">Never</option></select>
+        <div class="row" style="margin-top:10px">
+          <button class="primary" style="width:auto;margin:0" data-req="grant" data-id="${r.id}" data-email="${esc(r.email)}">Grant${mailOn ? ' & email' : ''}</button>
+          <button class="danger" data-req="refuse" data-id="${r.id}">Refuse</button>
+        </div></div>`;
+    }).join('') : '<p class="muted">No requests yet.</p>';
+  }
+
+  function renderCodes(codes) {
+    $('list').innerHTML = codes.length ? codes.map(c => {
+      const state = c.revoked ? 'revoked' : c.live ? 'active' : 'expired';
+      return `<div class="item">
+        <div class="top"><strong>${esc(c.label)}</strong><span class="status ${c.live ? 'live' : 'off'}">${state}</span></div>
+        <div class="tags">${c.groups.map(g => `<span class="tag">${GROUP_LABELS[g] || g}</span>`).join('')}</div>
+        <div class="muted">Created ${fmt(c.created)} · ${c.expires ? (c.expires > Date.now() ? 'expires ' : 'expired ') + fmt(c.expires) : 'no expiry'} · ${ago(c.lastUsed)}${c.uses ? ` (${c.uses}×)` : ''}</div>
+        <div class="row" style="margin-top:10px">
+          ${c.revoked ? `<button class="ghost" data-act="restore" data-id="${c.id}">Restore</button>` : `<button class="danger" data-act="revoke" data-id="${c.id}">Revoke</button>`}
+          <button class="ghost" data-act="delete" data-id="${c.id}">Delete</button>
+        </div>
+      </div>`;
+    }).join('') : '<p class="muted">No passcodes yet.</p>';
+  }
+
+  async function load() {
+    const data = await api('/admin/api/state');
+    show(true);
+    counts = data.counts || {};
+    mailOn = Boolean(data.mail);
+    $('mailOff').hidden = mailOn;
+    $('who').textContent = `Signed in as ${data.email}. Grant or refuse requests, create passcodes, revoke them any time.`;
+    $('groups').innerHTML = checks('new', ['cv']);
+    renderRequests(data.requests);
+    renderCodes(data.codes);
+  }
+
+  $('createForm').addEventListener('submit', async e => {
+    e.preventDefault();
+    $('createErr').textContent = '';
+    const groups = [...document.querySelectorAll('#groups input:checked')].map(i => i.value);
+    if (!groups.length) { $('createErr').textContent = 'Pick at least one group.'; return; }
+    try {
+      const r = await api('/admin/api/codes', { method: 'POST', body: JSON.stringify({ label: $('label').value, groups, days: Number($('days').value) }) });
+      $('label').value = '';
+      await load();
+      showCreated(r.passcode, r.message);
+    } catch (err) { $('createErr').textContent = err.message; }
+  });
+
+  const copy = async (text, btn) => {
+    try { await navigator.clipboard.writeText(text); const t = btn.textContent; btn.textContent = 'Copied ✓'; setTimeout(() => (btn.textContent = t), 1500); }
+    catch { $('msg').select(); }
+  };
+  $('copyCode').onclick = e => copy($('newCode').textContent, e.target);
+  $('copyMsg').onclick = e => copy($('msg').value, e.target);
+  if (navigator.share) { $('shareMsg').hidden = false; $('shareMsg').onclick = () => navigator.share({ text: $('msg').value }); }
+
+  // Two taps for anything that deletes; revoke / restore / grant / refuse act at once.
+  function armed(b, label) {
+    if (b.dataset.armed === '1') return true;
+    b.dataset.armed = '1'; const old = b.textContent; b.textContent = label;
+    setTimeout(() => { if (b.isConnected) { b.dataset.armed = ''; b.textContent = old; } }, 4000);
+    return false;
+  }
+  function err(where, t) { const p = document.createElement('p'); p.className = 'err'; p.textContent = t; $(where).prepend(p); }
+
+  $('list').addEventListener('click', async e => {
+    const b = e.target.closest('button[data-act]');
+    if (!b) return;
+    const { act, id } = b.dataset;
+    if (act === 'delete' && !armed(b, 'Tap again to delete')) return;
+    b.disabled = true;
+    try { await api(`/admin/api/codes/${id}/${act}`, { method: 'POST' }); await load(); }
+    catch (x) { err('list', x.message); b.disabled = false; }
+  });
+
+  $('requests').addEventListener('click', async e => {
+    const b = e.target.closest('button[data-req]');
+    if (!b) return;
+    const { req: act, id } = b.dataset;
+    if (act === 'delete' && !armed(b, 'Tap again to delete')) return;
+    if (act === 'refuse' && !armed(b, 'Tap again to refuse')) return;
+    let body = {};
+    if (act === 'grant') {
+      const groups = [...document.querySelectorAll(`input[name="g-${id}"]:checked`)].map(i => i.value);
+      if (!groups.length) return err('requests', 'Pick at least one group to grant.');
+      body = { groups, days: Number(document.querySelector(`[data-days="${id}"]`).value) };
+    }
+    b.disabled = true;
+    try {
+      const r = await api(`/admin/api/requests/${id}/${act}`, { method: 'POST', body: JSON.stringify(body) });
+      await load();
+      if (act === 'grant') showCreated(r.code.passcode, r.message, { email: b.dataset.email, subject: r.subject, emailed: r.emailed });
+    } catch (x) { err('requests', x.message); b.disabled = false; }
+  });
+
+  load().catch(() => show(false));
+</script>
+</body>
+</html>

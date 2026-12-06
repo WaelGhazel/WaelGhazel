@@ -5,3 +5,10 @@ coverage/
 .DS_Store
 *.log
 .env*
+dist-ssr/
+# Vault sources and passcodes: never commit
+private/
+# Cloudflare Worker local state and secrets
+vault-worker/.wrangler/
+vault-worker/.dev.vars
+vault-worker/node_modules/
