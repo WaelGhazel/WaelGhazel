@@ -26,7 +26,7 @@
     {
       "kind": "years",
       "value": "",
-      "label": "years of enterprise experience"
+      "label": "years of professional experience"
     },
     {
       "kind": "static",
@@ -39,7 +39,6 @@
       "label": "languages: French, English, Arabic"
     }
   ],
-  "experienceStart": "2023-06",
   "sidebar": {
     "nav": {
       "hero": "Home",
@@ -80,7 +79,8 @@
     "items": [
       {
         "title": "IT Business Analyst",
-        "date": "Jun 2023 - Present",
+        "start": "2023-06",
+        "end": "",
         "company": "NeoLedge, Lille, France (Remote)",
         "highlights": [
           "Built OCR + LLM extraction workflows that turn unstructured business documents into structured, indexed data.",
@@ -107,7 +107,8 @@
       },
       {
         "title": "Business Intelligence Intern",
-        "date": "Feb 2022 - May 2022",
+        "start": "2022-02",
+        "end": "2022-05",
         "company": "MEDIANET, Ariana, Tunisia",
         "highlights": [
           "Designed a data warehouse centralizing data from several project management systems.",
@@ -125,7 +126,8 @@
           "Developed and deployed a web-based BI platform using Django, enabling easy access to dashboards and analytics for project teams"
         ]
       }
-    ]
+    ],
+    "present": "Present"
   },
   "research": {
     "title": "Research",

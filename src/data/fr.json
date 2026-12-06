@@ -26,7 +26,7 @@
     {
       "kind": "years",
       "value": "",
-      "label": "ans d’expérience en entreprise"
+      "label": "ans d’expérience professionnelle"
     },
     {
       "kind": "static",
@@ -39,7 +39,6 @@
       "label": "langues : français, anglais, arabe"
     }
   ],
-  "experienceStart": "2023-06",
   "sidebar": {
     "nav": {
       "hero": "Accueil",
@@ -80,7 +79,8 @@
     "items": [
       {
         "title": "IT Business Analyst",
-        "date": "Juin 2023 – aujourd’hui",
+        "start": "2023-06",
+        "end": "",
         "company": "NeoLedge, Lille, France (à distance)",
         "highlights": [
           "Conception de workflows d’extraction OCR + LLM qui transforment des documents métier non structurés en données structurées et indexées.",
@@ -106,7 +106,8 @@
       },
       {
         "title": "Stagiaire Business Intelligence",
-        "date": "Févr. 2022 – mai 2022",
+        "start": "2022-02",
+        "end": "2022-05",
         "company": "MEDIANET, Ariana, Tunisie",
         "highlights": [
           "Conception d’un data warehouse centralisant les données de plusieurs outils de gestion de projets.",
@@ -124,7 +125,8 @@
           "Développement et déploiement d’une plateforme BI web basée sur Django, permettant un accès centralisé aux dashboards et analyses pour les équipes projet"
         ]
       }
-    ]
+    ],
+    "present": "aujourd’hui"
   },
   "research": {
     "title": "Recherche",
