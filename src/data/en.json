@@ -1,172 +1,431 @@
 {
+  "ui": {
+    "badge": "Open to roles in Europe",
+    "downloadCv": "Download CV",
+    "contactMe": "Contact me",
+    "cvFile": "CV/WaelGhazelEnglish.pdf",
+    "seePublication": "See publication",
+    "viewCode": "View on GitHub",
+    "seeResearch": "See research",
+    "showAll": "Show all responsibilities",
+    "showLess": "Show less",
+    "verify": "Verify",
+    "usedIn": "Used in",
+    "menu": "Open menu",
+    "closeMenu": "Close menu",
+    "switchLang": "Voir le site en français",
+    "rights": "All rights reserved."
+  },
   "hero": {
     "name": "Wael Ghazel",
-    "titles": [
-      "IT Business Analyst",
-      "AI Researcher"
-    ],
-    "statement": "AI & Data Expert | Research + Applied Engineering"
+    "title": "Applied AI & Data Engineer · Document AI & AI Security",
+    "subtitle": "I build OCR + LLM document automation for major French organizations, and I publish research on AI-based attack detection (Springer LNCS, 2026).",
+    "logistics": "Based in Tunis · Open to relocation across Europe · French & English"
   },
+  "stats": [
+    {
+      "kind": "years",
+      "value": "",
+      "label": "years of enterprise experience"
+    },
+    {
+      "kind": "static",
+      "value": "1",
+      "label": "Springer publication (CDVE 2026)"
+    },
+    {
+      "kind": "static",
+      "value": "3",
+      "label": "languages: French, English, Arabic"
+    }
+  ],
+  "experienceStart": "2023-06",
   "sidebar": {
     "nav": {
-      "home": "Home",
+      "hero": "Home",
       "about": "About",
-      "resume": "Resume",
-      "skills": "Skills",
+      "experience": "Experience",
+      "research": "Research",
       "projects": "Projects",
+      "skills": "Skills",
+      "education": "Education",
       "certifications": "Certifications",
-      "services": "Services",
       "contact": "Contact"
     }
   },
   "about": {
     "title": "About",
-    "description": "IT Business Analyst and AI-oriented engineer focused on enterprise data systems, workflow automation, and intelligent document processing. Experienced in building C# automation tools, API integrations, ETL pipelines, and BI dashboards within large-scale ECM environments handling high-volume, critical data. Strong focus on applied AI for document intelligence, including OCR-based extraction and LLM-driven structuring, classification, and automation of unstructured data. Proven ability to translate business needs into scalable, production-ready solutions improving efficiency, data quality, and decision-making in enterprise systems.",
-    "subtitle": "Business Analyst & AI Researcher",
-    "intro": "Here is a brief introduction about me",
-    "details": {
-      "birthday": "28 April 2000",
-      "website": "waelghazel.github.io/WaelGhazel",
-      "email": "mohamedwael.ghazel@gmail.com",
-      "age": "26",
-      "degree": "Master",
-      "phone": "+33 7 51 25 89 94",
-      "city": "Remote / International",
-      "status": "PhD Student, Full Time Employee",
-      "experience": "3+ Years"
+    "text": "I'm an IT Business Analyst and AI engineer working on enterprise document systems. At NeoLedge I turn business needs into working automation: OCR and LLM pipelines that read and classify documents, C# tools, API integrations and BI dashboards, for large French organizations. In parallel I'm a PhD researcher at ENSI (CRISTAL Lab), where I work on detecting known and zero-day attacks in Cloud of Things systems. I like problems where data, AI and real business constraints meet.",
+    "tiles": [
+      {
+        "label": "Location",
+        "value": "Tunis, Tunisia"
+      },
+      {
+        "label": "Languages",
+        "value": "French (professional), English (fluent), Arabic (native)"
+      },
+      {
+        "label": "Status",
+        "value": "IT Business Analyst (full time) and PhD researcher"
+      },
+      {
+        "label": "Looking for",
+        "value": "Data & AI roles in Europe, funded PhD positions"
+      }
+    ]
+  },
+  "experience": {
+    "title": "Experience",
+    "items": [
+      {
+        "title": "IT Business Analyst",
+        "date": "Jun 2023 - Present",
+        "company": "NeoLedge, Lille, France (Remote)",
+        "highlights": [
+          "Built OCR + LLM extraction workflows that turn unstructured business documents into structured, indexed data.",
+          "Developed C# automation tools and API integrations between client systems and the ECM platform.",
+          "Gathered requirements, wrote technical specifications and effort estimates for document workflows with French clients.",
+          "Built BI dashboards to monitor workflow performance and system usage.",
+          "Handled production support, incident analysis and client assistance."
+        ],
+        "clientLine": "Clients include major French banking, rail and public transport organizations.",
+        "bullets": [
+          "Business analysis, requirement gathering, technical specification, and effort estimation for enterprise ECM workflows and client needs",
+          "Development of C# automation tools to optimize document processing and reduce manual operations",
+          "Design and implementation of API integrations between external client systems and ECM platform",
+          "Configuration and customization of ECM workflows based on client requirements and business rules",
+          "Development of BI dashboards for monitoring workflow performance and system usage",
+          "Data processing including import/export pipelines, database handling, and optimization",
+          "Testing, validation, debugging, and production support for enterprise workflow features and extensions",
+          "Client support activities including incident analysis, troubleshooting, and resolution of production issues",
+          "Assistance to clients in diagnosing system behavior and ensuring operational continuity",
+          "Development of OCR-based automation tools for document processing and information extraction",
+          "Implementation of LLM-assisted extraction workflows for structuring unstructured business documents",
+          "Integration of AI modules into ECM workflows for document classification and indexing automation"
+        ]
+      },
+      {
+        "title": "Business Intelligence Intern",
+        "date": "Feb 2022 - May 2022",
+        "company": "MEDIANET, Ariana, Tunisia",
+        "highlights": [
+          "Designed a data warehouse centralizing data from several project management systems.",
+          "Built Python ETL pipelines to extract, clean and load heterogeneous data.",
+          "Built BI dashboards for project performance, profitability and progress.",
+          "Deployed a Django web platform giving project teams access to the dashboards."
+        ],
+        "clientLine": "",
+        "bullets": [
+          "Designed and implemented a data warehouse to centralize data from multiple project management systems",
+          "Built ETL pipelines (Python) to extract, clean, and transform data from heterogeneous sources into a structured warehouse",
+          "Developed automated data processing scripts for data collection, cleaning, and preparation",
+          "Designed and implemented BI dashboards to monitor project performance, profitability, and progress indicators",
+          "Built a full end-to-end Business Intelligence system including data ingestion, transformation, and visualization",
+          "Developed and deployed a web-based BI platform using Django, enabling easy access to dashboards and analytics for project teams"
+        ]
+      }
+    ]
+  },
+  "research": {
+    "title": "Research",
+    "phd": {
+      "label": "PhD",
+      "degree": "PhD in Artificial Intelligence & Cybersecurity",
+      "institution": "ENSI, University of Manouba (CRISTAL Lab)",
+      "date": "2025 - Present",
+      "topic": "Adaptive and intelligent security for Cloud of Things environments: anomaly detection and multi-agent defense."
+    },
+    "publication": {
+      "label": "Publication",
+      "title": "AI-driven identification of known and zero-day attacks in Cloud of Things systems",
+      "authors": "",
+      "venue": "CDVE 2026, Lecture Notes in Computer Science, Springer",
+      "presented": "Presented at CDVE 2026, Lüneburg, Germany, September 2026.",
+      "doi": "",
+      "doiLabel": "DOI"
+    },
+    "ongoing": {
+      "label": "Ongoing work",
+      "text": "Immune-inspired multi-agent security architecture for Cloud of Things, building on the AE-RAE model. Manuscript in preparation."
     }
+  },
+  "projects": {
+    "title": "Projects",
+    "items": [
+      {
+        "title": "Document AI: OCR + LLM extraction",
+        "type": "Professional",
+        "description": "My contribution to an enterprise ECM platform: OCR and LLM-assisted pipelines that extract, structure, classify and index unstructured business documents inside client workflows.",
+        "tech": [
+          "OCR",
+          "LLM",
+          "C#",
+          "API Integration"
+        ],
+        "link": "",
+        "linkKind": "",
+        "icon": "doc"
+      },
+      {
+        "title": "AE-RAE: zero-day attack detection",
+        "type": "Research",
+        "description": "Hybrid security model combining Autoencoders and Reinforced Autoencoders to detect known and zero-day attacks in Cloud of Things systems. Published at CDVE 2026 (Springer LNCS).",
+        "tech": [
+          "Autoencoders",
+          "Reinforcement Learning",
+          "Cybersecurity"
+        ],
+        "link": "#research",
+        "linkKind": "publication",
+        "icon": "shield"
+      },
+      {
+        "title": "TalentParse",
+        "type": "Personal",
+        "description": "AI-powered recruitment web application. Extracts key information from CVs with OCR and Gemma 3 (Ollama), then scores and matches candidates.",
+        "tech": [
+          "Gemma 3",
+          "Ollama",
+          "OCR",
+          "Python"
+        ],
+        "link": "https://github.com/WaelGhazel/TalentParse",
+        "linkKind": "github",
+        "icon": "cv"
+      },
+      {
+        "title": "Workflow BI dashboards",
+        "type": "Professional",
+        "description": "My contribution to an enterprise ECM platform: Power BI dashboards that track document flows, workflow performance and system usage for large corporate clients.",
+        "tech": [
+          "Power BI",
+          "SQL",
+          "Data Analysis"
+        ],
+        "link": "",
+        "linkKind": "",
+        "icon": "bi"
+      },
+      {
+        "title": "Data warehouse & BI platform",
+        "type": "Internship",
+        "description": "Data warehouse centralizing several project management systems, Python ETL pipelines, BI dashboards on project profitability and progress, and a Django platform serving them to project teams.",
+        "tech": [
+          "Python",
+          "ETL",
+          "Data Warehouse",
+          "Django"
+        ],
+        "link": "",
+        "linkKind": "",
+        "icon": "dw"
+      },
+      {
+        "title": "Multi-agent security simulation",
+        "type": "Research",
+        "description": "Immune-inspired multi-agent security architecture for Cloud of Things, building on the AE-RAE model. Manuscript in preparation.",
+        "tech": [
+          "Multi-agent systems",
+          "Anomaly detection",
+          "Cloud of Things"
+        ],
+        "link": "#research",
+        "linkKind": "research",
+        "icon": "agents"
+      }
+    ]
   },
   "skills": {
     "title": "Skills",
-    "technicalTitle": "Technical Proficiency",
-    "technical": [
+    "groups": [
       {
-        "name": "Python (PyTorch, TensorFlow, Scikit-learn)",
-        "value": 95
+        "name": "Document AI",
+        "pro": [
+          "OCR",
+          "LLM-based extraction",
+          "RAG",
+          "Document classification",
+          "Intelligent document processing (IDP)"
+        ],
+        "research": [
+          "Tesseract",
+          "Ollama",
+          "Transformers",
+          "LangChain",
+          "CrewAI",
+          "n8n"
+        ],
+        "usedIn": "Document AI, TalentParse"
       },
       {
-        "name": "AI Models (Transformers, GANs, Deep RL)",
-        "value": 90
+        "name": "ECM & document workflows",
+        "pro": [
+          "Document workflows",
+          "Business rules",
+          "High-volume document processing",
+          "Auto-indexing",
+          "Mail & records management"
+        ],
+        "research": [],
+        "usedIn": "Document AI, Workflow BI dashboards"
       },
       {
-        "name": "NLP & LLM (RAG, Agents)",
-        "value": 88
+        "name": "Machine learning & security research",
+        "pro": [],
+        "research": [
+          "Autoencoders",
+          "Deep learning",
+          "Reinforcement learning (DQN)",
+          "CNN",
+          "Anomaly detection",
+          "TensorFlow",
+          "PyTorch",
+          "Intrusion detection",
+          "Zero-day detection",
+          "IoT / Cloud of Things security",
+          "Multi-agent security"
+        ],
+        "usedIn": "AE-RAE, Multi-agent security simulation"
       },
       {
-        "name": "Data Engineering (Talend, ETL/ELT)",
-        "value": 85
+        "name": "Data engineering & databases",
+        "pro": [
+          "SQL",
+          "SQL Server",
+          "ETL design",
+          "Talend",
+          "Data cleaning & deduplication",
+          "Data quality",
+          "Data modelling"
+        ],
+        "research": [
+          "Python ETL",
+          "Pandas",
+          "NumPy",
+          "Data warehousing",
+          "SSIS",
+          "PostgreSQL",
+          "MySQL",
+          "SQLite",
+          "MongoDB"
+        ],
+        "usedIn": "Data warehouse & BI platform, Document AI"
       },
       {
-        "name": "SQL & NoSQL Databases",
-        "value": 92
+        "name": "BI & analytics",
+        "pro": [
+          "Power BI",
+          "DAX",
+          "Metabase",
+          "Qlik",
+          "KPI design",
+          "Dashboards & reporting"
+        ],
+        "research": [
+          "Plotly"
+        ],
+        "usedIn": "Workflow BI dashboards, Data warehouse & BI platform"
       },
       {
-        "name": "Software Dev (C#, Python, PHP)",
-        "value": 87
+        "name": "Integration",
+        "pro": [
+          "REST APIs",
+          "SOAP / web services",
+          "Postman",
+          "FTP / CSV ingestion",
+          "System-to-system orchestration"
+        ],
+        "research": [],
+        "usedIn": "Document AI"
       },
       {
-        "name": "Data Viz (Power BI, Tableau, Matplotlib)",
-        "value": 90
+        "name": "Software development",
+        "pro": [
+          "C# / .NET",
+          "Scripting"
+        ],
+        "research": [
+          "Python",
+          "Flask",
+          "Django",
+          "JavaScript",
+          "TypeScript",
+          "Java",
+          "PHP",
+          "Flutter / Dart",
+          "HTML / CSS"
+        ],
+        "usedIn": "Document AI, TalentParse, Data warehouse & BI platform"
+      },
+      {
+        "name": "Business analysis & delivery",
+        "pro": [
+          "Requirements gathering",
+          "Functional & technical specs",
+          "Effort estimation",
+          "Impact analysis",
+          "UAT & release validation",
+          "Client workshops",
+          "Process modelling",
+          "Agile Scrum",
+          "Jira",
+          "Incident management & production support"
+        ],
+        "research": [
+          "CRISP-DM"
+        ],
+        "usedIn": ""
+      },
+      {
+        "name": "Cloud, DevOps & tooling",
+        "pro": [],
+        "research": [
+          "Docker",
+          "Git",
+          "Linux",
+          "Oracle Cloud (OCI)",
+          "Claude Code",
+          "Agent workflows"
+        ],
+        "usedIn": ""
       }
     ],
-    "knowledgeTitle": "Technologies & Tools",
-    "knowledge": [
-      "PyTorch",
-      "TensorFlow",
-      "Scikit-learn",
-      "Pandas",
-      "Numpy",
-      "Ollama",
-      "HuggingFace",
-      "FastAPI",
-      "Django",
-      "Talend",
-      "MySQL",
-      "PostgreSQL",
-      "Power BI",
-      "MetaBase",
-      "Docker",
-      "Git",
-      "CI/CD",
-      "Azure",
-      "Cloud of Things"
-    ]
+    "legendPro": "Used in professional work",
+    "legendResearch": "Used in research or projects"
   },
-  "resume": {
-    "title": "Resume",
-    "summary": {
-      "title": "Summary",
-      "name": "Wael Ghazel",
-      "description": "AI-driven Business Analyst and AI Researcher (PhD Student). Expertise in deep learning, cybersecurity, and data engineering. Skilled in bridging business needs with advanced technical solutions."
-    },
-    "education": {
-      "title": "Education",
-      "items": [
-        {
-          "degree": "PhD in Artificial Intelligence & Cybersecurity",
-          "date": "2025 - Present",
-          "institution": "ENSI",
-          "description": "Research focusing on adaptive security solutions for distributed systems and Cloud of Things."
-        },
-        {
-          "degree": "Master of Artificial Intelligence",
-          "date": "2022 - 2024",
-          "institution": "Higher School Of Digital Economy, Manouba",
-          "description": "Master's in Artificial Intelligence (Research) with a focus on optimization, deep learning, and reinforcement learning."
-        },
-        {
-          "degree": "Bachelor of Business Intelligence",
-          "date": "2019 - 2022",
-          "institution": "Higher School Of Digital Economy, Manouba",
-          "description": "Specialization in data analytics and business intelligence."
-        }
-      ]
-    },
-    "experience": {
-      "title": "Professional Experience",
-      "items": [
-        {
-          "title": "IT Business Analyst",
-          "date": "Jun 2023 - Present",
-          "company": "Neoledge, Lille, FR (Remote)",
-          "bullets": [
-            "Business analysis, requirement gathering, technical specification, and effort estimation for enterprise ECM workflows and client needs",
-            "Development of C# automation tools to optimize document processing and reduce manual operations",
-            "Design and implementation of API integrations between external client systems and ECM platform",
-            "Configuration and customization of ECM workflows based on client requirements and business rules",
-            "Development of BI dashboards for monitoring workflow performance and system usage",
-            "Data processing including import/export pipelines, database handling, and optimization",
-            "Testing, validation, debugging, and production support for enterprise workflow features and extensions",
-            "Client support activities including incident analysis, troubleshooting, and resolution of production issues",
-            "Assistance to clients in diagnosing system behavior and ensuring operational continuity",
-            "Development of OCR-based automation tools for document processing and information extraction",
-            "Implementation of LLM-assisted extraction workflows for structuring unstructured business documents",
-            "Integration of AI modules into ECM workflows for document classification and indexing automation"
-          ]
-        },
-        {
-          "title": "Business Intelligence Intern",
-          "date": "Feb 2022 - May 2022",
-          "company": "MEDIANET, Ariana, TN",
-          "bullets": [
-            "Designed and implemented a data warehouse to centralize data from multiple project management systems",
-            "Built ETL pipelines (Python) to extract, clean, and transform data from heterogeneous sources into a structured warehouse",
-            "Developed automated data processing scripts for data collection, cleaning, and preparation",
-            "Designed and implemented BI dashboards to monitor project performance, profitability, and progress indicators",
-            "Built a full end-to-end Business Intelligence system including data ingestion, transformation, and visualization",
-            "Developed and deployed a web-based BI platform using Django, enabling easy access to dashboards and analytics for project teams"
-          ]
-        }
-      ]
-    },
-    "download": {
-      "en": "Download CV (English PDF)",
-      "fr": "Télécharger CV (French PDF)"
-    }
+  "education": {
+    "title": "Education",
+    "items": [
+      {
+        "degree": "PhD in Artificial Intelligence & Cybersecurity",
+        "date": "2025 - Present",
+        "institution": "ENSI",
+        "description": "Research focusing on adaptive security solutions for distributed systems and Cloud of Things."
+      },
+      {
+        "degree": "Master of Artificial Intelligence",
+        "date": "2022 - 2024",
+        "institution": "Higher School Of Digital Economy, Manouba",
+        "description": "Master's in Artificial Intelligence (Research) with a focus on optimization, deep learning, and reinforcement learning."
+      },
+      {
+        "degree": "Bachelor of Business Intelligence",
+        "date": "2019 - 2022",
+        "institution": "Higher School Of Digital Economy, Manouba",
+        "description": "Specialization in data analytics and business intelligence."
+      }
+    ]
   },
   "certifications": {
     "title": "Certifications",
     "items": [
+      {
+        "title": "Google Data Analytics Professional Certificate",
+        "issuer": "Google",
+        "date": "Mar 2022",
+        "link": "https://coursera.org/verify/professional-cert/EPV3LFNBUEL6"
+      },
       {
         "title": "Mining Quality Prediction Using Machine & Deep Learning",
         "issuer": "Coursera",
@@ -184,121 +443,18 @@
         "issuer": "Coursera",
         "date": "Oct 2022",
         "link": "https://coursera.org/verify/ZVEWP2VB5NGQ"
-      },
-      {
-        "title": "Deep Learning Specialization",
-        "issuer": "Coursera (DeepLearning.AI)",
-        "date": "In Progress",
-        "link": "https://coursera.org/verify/RZY7RXZ2KF27",
-        "details": "Neural Networks and Deep Learning"
-      },
-      {
-        "title": "Google Data Analytics Professional Certificate",
-        "issuer": "Google",
-        "date": "Mar 2022",
-        "link": "https://coursera.org/verify/professional-cert/EPV3LFNBUEL6"
-      },
-      {
-        "title": "The Fundamentals Of Digital Marketing",
-        "issuer": "Google",
-        "date": "Oct 2021",
-        "link": "https://learndigital.withgoogle.com/link/1qsdpcedm9s"
-      },
-      {
-        "title": "C for Everyone: Programming Fundamentals",
-        "issuer": "Coursera",
-        "date": "Sep 2020",
-        "link": "https://www.coursera.org/verify/A57V7B8DTRR9"
-      }
-    ]
-  },
-  "projects": {
-    "title": "Projects",
-    "items": [
-      {
-        "title": "TalentParse",
-        "description": "AI-powered web application for intelligent recruitment. Extracts key info from CVs using Gemma3 (Ollama) for scoring and matching.",
-        "tech": [
-          "Gemma3",
-          "Ollama",
-          "OCR",
-          "Python"
-        ],
-        "link": "https://github.com/WaelGhazel/TalentParse",
-        "img": "/img/TalentParse.png"
-      },
-      {
-        "title": "AE-RAE",
-        "description": "Hybrid AI security model combining Autoencoders and Reinforced Autoencoders for 0-day attack detection in Cloud of Things.",
-        "tech": [
-          "Autoencoders",
-          "Reinforcement Learning",
-          "Cybersecurity"
-        ],
-        "link": null,
-        "img": "/img/AE-RAE.png"
-      },
-      {
-        "title": "Elise.Automate",
-        "description": "Business task automation tool deployed in major institutions like Crédit Agricole, SNCF, and Banque de France.",
-        "tech": [
-          "C#",
-          "Automation",
-          "API Integration"
-        ],
-        "link": null,
-        "img": "/img/Automate.png"
-      },
-      {
-        "title": "Elise.BI",
-        "description": "Power BI dashboards for document tracking and real-time productivity monitoring for large corporate clients.",
-        "tech": [
-          "Power BI",
-          "Data Analysis",
-          "SQL"
-        ],
-        "link": null,
-        "img": "/img/BI.png"
-      },
-      {
-        "title": "Musify",
-        "description": "Social music platform with PHP MVC architecture and admin panel for user/content management.",
-        "tech": [
-          "PHP",
-          "MVC",
-          "MySQL"
-        ],
-        "link": "https://github.com/WaelGhazel/Musify",
-        "img": "/img/musify.png"
-      }
-    ]
-  },
-  "services": {
-    "title": "Services",
-    "description": "I provide expertise in Business Analysis, AI Solutions, Data Analysis, and Research Collaboration.",
-    "items": [
-      {
-        "title": "Business Analysis",
-        "description": "Bridging business needs with technical solutions to optimize processes."
-      },
-      {
-        "title": "AI Solutions",
-        "description": "Design and development of intelligent systems tailored to business needs."
-      },
-      {
-        "title": "Data Analysis",
-        "description": "Extracting meaningful insights from complex datasets to drive strategy."
-      },
-      {
-        "title": "Research Collaboration",
-        "description": "Partnering on academic and industrial research projects in AI and Cybersecurity."
       }
     ]
   },
   "contact": {
-    "title": "Let's connect and build the future",
-    "email": "Email",
-    "phone": "Call",
-    "whatsapp": "WhatsApp"
+    "title": "Let's talk",
+    "emailLabel": "Email",
+    "email": "mohamedwael.ghazel@gmail.com",
+    "phoneLabel": "Phone",
+    "phone": "+33 7 51 25 89 94",
+    "phoneHref": "tel:+33751258994",
+    "whatsapp": "https://wa.me/33751258994",
+    "cvEn": "Download CV (English)",
+    "cvFr": "Download CV (French)"
   }
 }
