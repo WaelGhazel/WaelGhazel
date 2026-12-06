@@ -1,171 +1,430 @@
 {
+  "ui": {
+    "badge": "Ouvert aux opportunités en Europe",
+    "downloadCv": "Télécharger mon CV",
+    "contactMe": "Me contacter",
+    "cvFile": "CV/WaelGhazelFrançais.pdf",
+    "seePublication": "Voir la publication",
+    "viewCode": "Voir sur GitHub",
+    "seeResearch": "Voir la recherche",
+    "showAll": "Voir toutes les responsabilités",
+    "showLess": "Réduire",
+    "verify": "Vérifier",
+    "usedIn": "Utilisé dans",
+    "menu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "switchLang": "View the site in English",
+    "rights": "Tous droits réservés."
+  },
   "hero": {
     "name": "Wael Ghazel",
-    "titles": [
-      "IT Business Analyst",
-      "Chercheur en IA"
-    ],
-    "statement": "Expert IA & Data | Recherche + Ingénierie Appliquée"
+    "title": "Ingénieur IA & Data appliquée · IA documentaire & sécurité par l'IA",
+    "subtitle": "Je conçois des automatisations documentaires OCR + LLM pour de grandes organisations françaises, et je publie des travaux de recherche sur la détection d'attaques par l'IA (Springer LNCS, 2026).",
+    "logistics": "Basé à Tunis · Mobile partout en Europe · Français & anglais"
   },
+  "stats": [
+    {
+      "kind": "years",
+      "value": "",
+      "label": "ans d'expérience en entreprise"
+    },
+    {
+      "kind": "static",
+      "value": "1",
+      "label": "publication Springer (CDVE 2026)"
+    },
+    {
+      "kind": "static",
+      "value": "3",
+      "label": "langues : français, anglais, arabe"
+    }
+  ],
+  "experienceStart": "2023-06",
   "sidebar": {
     "nav": {
-      "home": "Accueil",
+      "hero": "Accueil",
       "about": "À propos",
-      "resume": "CV",
-      "skills": "Compétences",
+      "experience": "Expérience",
+      "research": "Recherche",
       "projects": "Projets",
+      "skills": "Compétences",
+      "education": "Formation",
       "certifications": "Certifications",
-      "services": "Services",
       "contact": "Contact"
     }
   },
   "about": {
     "title": "À propos",
-    "description": "IT Business Analyst et ingénieur orienté IA, spécialisé dans les systèmes de données en entreprise, l’automatisation des workflows et le traitement intelligent de documents. Expérience dans le développement d’outils d’automatisation en C#, d’intégrations API, de pipelines ETL et de tableaux de bord BI au sein d’environnements ECM à forte volumétrie et données critiques. Forte orientation vers l’IA appliquée au traitement documentaire, incluant l’extraction via OCR et les modèles LLM pour la structuration, classification et automatisation de données non structurées. Capacité à transformer les besoins métiers en solutions scalables et industrialisées améliorant l’efficacité, la qualité des données et la prise de décision en entreprise.",
-    "subtitle": "IT Business Analyst & Chercheur en IA",
-    "intro": "Voici une brève introduction me concernant",
-    "details": {
-      "birthday": "28 Avril 2000",
-      "website": "waelghazel.github.io/WaelGhazel",
-      "email": "mohamedwael.ghazel@gmail.com",
-      "age": "26",
-      "degree": "Master",
-      "phone": "+33 7 51 25 89 94",
-      "city": "Remote / International",
-      "status": "Doctorant, Employé à temps plein",
-      "experience": "3+ ans"
+    "text": "Je suis IT Business Analyst et ingénieur IA, spécialisé dans les systèmes documentaires d'entreprise. Chez NeoLedge, je transforme des besoins métier en automatisations concrètes : pipelines OCR et LLM qui lisent et classent les documents, outils C#, intégrations API et tableaux de bord BI, pour de grandes organisations françaises. En parallèle, je suis doctorant à l'ENSI (laboratoire CRISTAL), où je travaille sur la détection d'attaques connues et zero-day dans les systèmes Cloud of Things. J'aime les problèmes où se rencontrent la donnée, l'IA et les contraintes métier réelles.",
+    "tiles": [
+      {
+        "label": "Localisation",
+        "value": "Tunis, Tunisie"
+      },
+      {
+        "label": "Langues",
+        "value": "Français (professionnel), anglais (courant), arabe (langue maternelle)"
+      },
+      {
+        "label": "Statut",
+        "value": "IT Business Analyst (temps plein) et doctorant"
+      },
+      {
+        "label": "Recherche",
+        "value": "Postes Data & IA en Europe, doctorats financés"
+      }
+    ]
+  },
+  "experience": {
+    "title": "Expérience",
+    "items": [
+      {
+        "title": "IT Business Analyst",
+        "date": "Juin 2023 - Présent",
+        "company": "NeoLedge, Lille, France (à distance)",
+        "highlights": [
+          "Conception de workflows d'extraction OCR + LLM qui transforment des documents métier non structurés en données structurées et indexées.",
+          "Développement d'outils d'automatisation C# et d'intégrations API entre les systèmes clients et la plateforme ECM.",
+          "Recueil des besoins, rédaction de spécifications techniques et chiffrage des workflows documentaires avec des clients français.",
+          "Création de tableaux de bord BI pour suivre la performance des workflows et l'utilisation du système.",
+          "Support en production, analyse d'incidents et assistance aux clients."
+        ],
+        "clientLine": "Clients : grandes organisations françaises de la banque, du ferroviaire et des transports publics.",
+        "bullets": [
+          "Analyse des besoins métiers, recueil des exigences, spécifications fonctionnelles et techniques, chiffrage pour workflows ECM et besoins clients",
+          "Développement d’outils d’automatisation en C# pour optimiser le traitement documentaire et réduire les opérations manuelles",
+          "Conception et mise en place d’intégrations API entre systèmes clients externes et plateforme ECM",
+          "Configuration et paramétrage des workflows ECM selon besoins et règles métier",
+          "Développement de tableaux de bord BI pour le suivi des performances et de l’utilisation des systèmes",
+          "Traitement de données incluant flux d’import/export, manipulation et optimisation de bases de données",
+          "Tests, validation, débogage et support en production des fonctionnalités et extensions",
+          "Support client : analyse d’incidents, diagnostic et résolution de problèmes en production, maintien de la continuité opérationnelle",
+          "Développement de solutions OCR pour l’extraction et le traitement automatique de documents",
+          "Mise en place de pipelines d’extraction assistés par LLM pour structurer des documents non structurés",
+          "Intégration de modules IA dans les workflows ECM pour classification et indexation automatique"
+        ]
+      },
+      {
+        "title": "Stagiaire Business Intelligence",
+        "date": "Fév 2022 - Mai 2022",
+        "company": "MEDIANET, Ariana, Tunisie",
+        "highlights": [
+          "Conception d'un data warehouse centralisant les données de plusieurs outils de gestion de projets.",
+          "Développement de pipelines ETL Python pour extraire, nettoyer et charger des données hétérogènes.",
+          "Création de tableaux de bord BI sur la performance, la rentabilité et l'avancement des projets.",
+          "Déploiement d'une plateforme web Django donnant aux équipes projet l'accès aux tableaux de bord."
+        ],
+        "clientLine": "",
+        "bullets": [
+          "Conception et mise en place d’un data warehouse pour centraliser les données issues de plusieurs systèmes de gestion de projets",
+          "Développement de pipelines ETL (Python) pour extraire, nettoyer et transformer des données provenant de sources hétérogènes vers un entrepôt structuré",
+          "Développement de scripts automatisés de traitement de données pour la collecte, le nettoyage et la préparation des données",
+          "Conception et développement de tableaux de bord BI pour le suivi des performances des projets, de la rentabilité et des indicateurs d’avancement",
+          "Mise en place d’un système complet de Business Intelligence incluant ingestion, transformation et visualisation des données",
+          "Développement et déploiement d’une plateforme BI web basée sur Django, permettant un accès centralisé aux dashboards et analyses pour les équipes projet"
+        ]
+      }
+    ]
+  },
+  "research": {
+    "title": "Recherche",
+    "phd": {
+      "label": "Doctorat",
+      "degree": "Doctorat en Intelligence Artificielle & Cybersécurité",
+      "institution": "ENSI, Université de la Manouba (laboratoire CRISTAL)",
+      "date": "2025 - Présent",
+      "topic": "Sécurité adaptative et intelligente pour les environnements Cloud of Things : détection d'anomalies et défense multi-agents."
+    },
+    "publication": {
+      "label": "Publication",
+      "title": "AI-driven identification of known and zero-day attacks in Cloud of Things systems",
+      "authors": "",
+      "venue": "CDVE 2026, Lecture Notes in Computer Science, Springer",
+      "presented": "Présenté à CDVE 2026, Lüneburg, Allemagne, septembre 2026.",
+      "doi": "",
+      "doiLabel": "DOI"
+    },
+    "ongoing": {
+      "label": "Travaux en cours",
+      "text": "Architecture de sécurité multi-agents inspirée du système immunitaire pour le Cloud of Things, dans la continuité du modèle AE-RAE. Article en préparation."
     }
+  },
+  "projects": {
+    "title": "Projets",
+    "items": [
+      {
+        "title": "IA documentaire : extraction OCR + LLM",
+        "type": "Professionnel",
+        "description": "Ma contribution à une plateforme ECM d'entreprise : pipelines OCR et LLM qui extraient, structurent, classent et indexent des documents métier non structurés dans les workflows clients.",
+        "tech": [
+          "OCR",
+          "LLM",
+          "C#",
+          "Intégration API"
+        ],
+        "link": "",
+        "linkKind": "",
+        "icon": "doc"
+      },
+      {
+        "title": "AE-RAE : détection d'attaques zero-day",
+        "type": "Recherche",
+        "description": "Modèle de sécurité hybride combinant Autoencodeurs et Autoencodeurs renforcés pour détecter les attaques connues et zero-day dans les systèmes Cloud of Things. Publié à CDVE 2026 (Springer LNCS).",
+        "tech": [
+          "Autoencodeurs",
+          "Apprentissage par renforcement",
+          "Cybersécurité"
+        ],
+        "link": "#research",
+        "linkKind": "publication",
+        "icon": "shield"
+      },
+      {
+        "title": "TalentParse",
+        "type": "Personnel",
+        "description": "Application web de recrutement basée sur l'IA. Extrait les informations clés des CV avec l'OCR et Gemma 3 (Ollama), puis évalue et classe les candidats.",
+        "tech": [
+          "Gemma 3",
+          "Ollama",
+          "OCR",
+          "Python"
+        ],
+        "link": "https://github.com/WaelGhazel/TalentParse",
+        "linkKind": "github",
+        "icon": "cv"
+      },
+      {
+        "title": "Tableaux de bord BI des workflows",
+        "type": "Professionnel",
+        "description": "Ma contribution à une plateforme ECM d'entreprise : tableaux de bord Power BI qui suivent les flux documentaires, la performance des workflows et l'utilisation du système pour de grands clients.",
+        "tech": [
+          "Power BI",
+          "SQL",
+          "Analyse de données"
+        ],
+        "link": "",
+        "linkKind": "",
+        "icon": "bi"
+      },
+      {
+        "title": "Data warehouse & plateforme BI",
+        "type": "Stage",
+        "description": "Data warehouse centralisant plusieurs outils de gestion de projets, pipelines ETL Python, tableaux de bord BI sur la rentabilité et l'avancement des projets, et plateforme Django pour les équipes projet.",
+        "tech": [
+          "Python",
+          "ETL",
+          "Data Warehouse",
+          "Django"
+        ],
+        "link": "",
+        "linkKind": "",
+        "icon": "dw"
+      },
+      {
+        "title": "Simulation de sécurité multi-agents",
+        "type": "Recherche",
+        "description": "Architecture de sécurité multi-agents inspirée du système immunitaire pour le Cloud of Things, dans la continuité du modèle AE-RAE. Article en préparation.",
+        "tech": [
+          "Systèmes multi-agents",
+          "Détection d'anomalies",
+          "Cloud of Things"
+        ],
+        "link": "#research",
+        "linkKind": "research",
+        "icon": "agents"
+      }
+    ]
   },
   "skills": {
     "title": "Compétences",
-    "technicalTitle": "Connaissances Techniques",
-    "technical": [
+    "groups": [
       {
-        "name": "Python (PyTorch, TensorFlow, Scikit-learn)",
-        "value": 95
+        "name": "IA documentaire",
+        "pro": [
+          "OCR",
+          "Extraction par LLM",
+          "RAG",
+          "Classification de documents",
+          "Traitement intelligent de documents (IDP)"
+        ],
+        "research": [
+          "Tesseract",
+          "Ollama",
+          "Transformers",
+          "LangChain",
+          "CrewAI",
+          "n8n"
+        ],
+        "usedIn": "IA documentaire, TalentParse"
       },
       {
-        "name": "Modèles IA (Transformers, GANs, Deep RL)",
-        "value": 90
+        "name": "ECM & workflows documentaires",
+        "pro": [
+          "Workflows documentaires",
+          "Règles métier",
+          "Traitement documentaire à forte volumétrie",
+          "Indexation automatique",
+          "Gestion du courrier & archivage (GEC)"
+        ],
+        "research": [],
+        "usedIn": "IA documentaire, Tableaux de bord BI des workflows"
       },
       {
-        "name": "NLP & LLM (RAG, Agents)",
-        "value": 88
+        "name": "Machine learning & recherche en sécurité",
+        "pro": [],
+        "research": [
+          "Autoencodeurs",
+          "Deep learning",
+          "Apprentissage par renforcement (DQN)",
+          "CNN",
+          "Détection d'anomalies",
+          "TensorFlow",
+          "PyTorch",
+          "Détection d'intrusion",
+          "Détection zero-day",
+          "Sécurité IoT / Cloud of Things",
+          "Sécurité multi-agents"
+        ],
+        "usedIn": "AE-RAE, Simulation de sécurité multi-agents"
       },
       {
-        "name": "Data Engineering (Talend, ETL/ELT)",
-        "value": 85
+        "name": "Data engineering & bases de données",
+        "pro": [
+          "SQL",
+          "SQL Server",
+          "Conception ETL",
+          "Talend",
+          "Nettoyage & dédoublonnage",
+          "Qualité des données",
+          "Modélisation des données"
+        ],
+        "research": [
+          "Python ETL",
+          "Pandas",
+          "NumPy",
+          "Data warehousing",
+          "SSIS",
+          "PostgreSQL",
+          "MySQL",
+          "SQLite",
+          "MongoDB"
+        ],
+        "usedIn": "Data warehouse & plateforme BI, IA documentaire"
       },
       {
-        "name": "Bases de données SQL & NoSQL",
-        "value": 92
+        "name": "BI & analytique",
+        "pro": [
+          "Power BI",
+          "DAX",
+          "Metabase",
+          "Qlik",
+          "Conception de KPI",
+          "Tableaux de bord & reporting"
+        ],
+        "research": [
+          "Plotly"
+        ],
+        "usedIn": "Tableaux de bord BI des workflows, Data warehouse & plateforme BI"
       },
       {
-        "name": "Dév Logiciel (C#, Python, PHP)",
-        "value": 87
+        "name": "Intégration",
+        "pro": [
+          "API REST",
+          "SOAP / web services",
+          "Postman",
+          "Ingestion FTP / CSV",
+          "Orchestration inter-systèmes"
+        ],
+        "research": [],
+        "usedIn": "IA documentaire"
       },
       {
-        "name": "Data Viz (Power BI, Tableau, Matplotlib)",
-        "value": 90
+        "name": "Développement logiciel",
+        "pro": [
+          "C# / .NET",
+          "Scripting"
+        ],
+        "research": [
+          "Python",
+          "Flask",
+          "Django",
+          "JavaScript",
+          "TypeScript",
+          "Java",
+          "PHP",
+          "Flutter / Dart",
+          "HTML / CSS"
+        ],
+        "usedIn": "IA documentaire, TalentParse, Data warehouse & plateforme BI"
+      },
+      {
+        "name": "Business analysis & delivery",
+        "pro": [
+          "Recueil des besoins",
+          "Spécifications fonctionnelles & techniques",
+          "Chiffrage",
+          "Analyse d'impact",
+          "Recette & validation des livraisons",
+          "Ateliers clients",
+          "Modélisation des processus",
+          "Agile Scrum",
+          "Jira",
+          "Gestion d'incidents & MCO"
+        ],
+        "research": [
+          "CRISP-DM"
+        ],
+        "usedIn": ""
+      },
+      {
+        "name": "Cloud, DevOps & outils",
+        "pro": [],
+        "research": [
+          "Docker",
+          "Git",
+          "Linux",
+          "Oracle Cloud (OCI)",
+          "Claude Code",
+          "Workflows d'agents"
+        ],
+        "usedIn": ""
       }
     ],
-    "knowledgeTitle": "Technologies & Outils",
-    "knowledge": [
-      "PyTorch",
-      "TensorFlow",
-      "Scikit-learn",
-      "Pandas",
-      "Numpy",
-      "Ollama",
-      "HuggingFace",
-      "FastAPI",
-      "Django",
-      "Talend",
-      "MySQL",
-      "PostgreSQL",
-      "Power BI",
-      "MetaBase",
-      "Docker",
-      "Git",
-      "CI/CD",
-      "Azure",
-      "Cloud of Things"
-    ]
+    "legendPro": "Utilisé en entreprise",
+    "legendResearch": "Utilisé en recherche ou en projet"
   },
-  "resume": {
-    "title": "CV",
-    "summary": {
-      "title": "Résumé",
-      "name": "Wael Ghazel",
-      "description": "Business Analyst axé sur l'IA et Chercheur en IA (Doctorant). Expertise en deep learning, cybersécurité et ingénierie des données. Compétent pour faire le pont entre les besoins métier et les solutions techniques avancées."
-    },
-    "education": {
-      "title": "Éducation",
-      "items": [
-        {
-          "degree": "Doctorat en Intelligence Artificielle & Cybersécurité",
-          "date": "2025 - Présent",
-          "institution": "ENSI",
-          "description": "Recherche axée sur les solutions de sécurité adaptatives pour les systèmes distribués et le Cloud of Things."
-        },
-        {
-          "degree": "Master en Intelligence Artificielle",
-          "date": "2022 - 2024",
-          "institution": "École Supérieure de l'Économie Numérique, Manouba",
-          "description": "Master en Intelligence Artificielle (Recherche) axé sur l'optimisation, le deep learning et le reinforcement learning."
-        },
-        {
-          "degree": "Licence en Business Intelligence",
-          "date": "2019 - 2022",
-          "institution": "École Supérieure de l'Économie Numérique, Manouba",
-          "description": "Cours de spécialisation en analyse de données et business intelligence."
-        }
-      ]
-    },
-    "experience": {
-      "title": "Expérience Professionnelle",
-      "items": [
-        {
-          "title": "IT Business Analyst",
-          "date": "juin 2023 - Présent",
-          "company": "Neoledge, Lille, FR (Remote)",
-          "bullets": [
-            "Analyse des besoins métiers, recueil des exigences, spécifications fonctionnelles et techniques, chiffrage pour workflows ECM et besoins clients",
-            "Développement d’outils d’automatisation en C# pour optimiser le traitement documentaire et réduire les opérations manuelles",
-            "Conception et mise en place d’intégrations API entre systèmes clients externes et plateforme ECM",
-            "Configuration et paramétrage des workflows ECM selon besoins et règles métier",
-            "Développement de tableaux de bord BI pour le suivi des performances et de l’utilisation des systèmes",
-            "Traitement de données incluant flux d’import/export, manipulation et optimisation de bases de données",
-            "Tests, validation, débogage et support en production des fonctionnalités et extensions",
-            "Support client : analyse d’incidents, diagnostic et résolution de problèmes en production, maintien de la continuité opérationnelle",
-            "Développement de solutions OCR pour l’extraction et le traitement automatique de documents",
-            "Mise en place de pipelines d’extraction assistés par LLM pour structurer des documents non structurés",
-            "Intégration de modules IA dans les workflows ECM pour classification et indexation automatique"
-          ]
-        },
-        {
-          "title": "Stagiaire Business Intelligence",
-          "date": "Fév 2022 - Mai 2022",
-          "company": "MEDIANET, Ariana, TN",
-          "bullets": [
-            "Conception et mise en place d’un data warehouse pour centraliser les données issues de plusieurs systèmes de gestion de projets",
-            "Développement de pipelines ETL (Python) pour extraire, nettoyer et transformer des données provenant de sources hétérogènes vers un entrepôt structuré",
-            "Développement de scripts automatisés de traitement de données pour la collecte, le nettoyage et la préparation des données",
-            "Conception et développement de tableaux de bord BI pour le suivi des performances des projets, de la rentabilité et des indicateurs d’avancement",
-            "Mise en place d’un système complet de Business Intelligence incluant ingestion, transformation et visualisation des données",
-            "Développement et déploiement d’une plateforme BI web basée sur Django, permettant un accès centralisé aux dashboards et analyses pour les équipes projet"
-          ]
-        }
-      ]
-    },
-    "download": {
-      "en": "Télécharger CV (Anglais PDF)",
-      "fr": "Télécharger CV (Français PDF)"
-    }
+  "education": {
+    "title": "Formation",
+    "items": [
+      {
+        "degree": "Doctorat en Intelligence Artificielle & Cybersécurité",
+        "date": "2025 - Présent",
+        "institution": "ENSI",
+        "description": "Recherche axée sur les solutions de sécurité adaptatives pour les systèmes distribués et le Cloud of Things."
+      },
+      {
+        "degree": "Master en Intelligence Artificielle",
+        "date": "2022 - 2024",
+        "institution": "École Supérieure de l'Économie Numérique, Manouba",
+        "description": "Master en Intelligence Artificielle (Recherche) axé sur l'optimisation, le deep learning et le reinforcement learning."
+      },
+      {
+        "degree": "Licence en Business Intelligence",
+        "date": "2019 - 2022",
+        "institution": "École Supérieure de l'Économie Numérique, Manouba",
+        "description": "Cours de spécialisation en analyse de données et business intelligence."
+      }
+    ]
   },
   "certifications": {
     "title": "Certifications",
     "items": [
+      {
+        "title": "Certificat Professionnel Google Data Analytics",
+        "issuer": "Google",
+        "date": "Mar 2022",
+        "link": "https://coursera.org/verify/professional-cert/EPV3LFNBUEL6"
+      },
       {
         "title": "Mining Quality Prediction Using Machine & Deep Learning",
         "issuer": "Coursera",
@@ -183,121 +442,18 @@
         "issuer": "Coursera",
         "date": "Oct 2022",
         "link": "https://coursera.org/verify/ZVEWP2VB5NGQ"
-      },
-      {
-        "title": "Deep Learning Specialization",
-        "issuer": "Coursera (DeepLearning.AI)",
-        "date": "En cours",
-        "link": "https://coursera.org/verify/RZY7RXZ2KF27",
-        "details": "Neural Networks and Deep Learning"
-      },
-      {
-        "title": "Certificat Professionnel Google Data Analytics",
-        "issuer": "Google",
-        "date": "Mar 2022",
-        "link": "https://coursera.org/verify/professional-cert/EPV3LFNBUEL6"
-      },
-      {
-        "title": "The Fundamentals Of Digital Marketing",
-        "issuer": "Google",
-        "date": "Oct 2021",
-        "link": "https://learndigital.withgoogle.com/link/1qsdpcedm9s"
-      },
-      {
-        "title": "C for Everyone: Programming Fundamentals",
-        "issuer": "Coursera",
-        "date": "Sep 2020",
-        "link": "https://www.coursera.org/verify/A57V7B8DTRR9"
-      }
-    ]
-  },
-  "projects": {
-    "title": "Projets",
-    "items": [
-      {
-        "title": "TalentParse",
-        "description": "Application web IA pour le recrutement intelligent. Extraction d'infos clés de CV via Gemma3 (Ollama) pour le scoring.",
-        "tech": [
-          "Gemma3",
-          "Ollama",
-          "OCR",
-          "Python"
-        ],
-        "link": "https://github.com/WaelGhazel/TalentParse",
-        "img": "/img/TalentParse.png"
-      },
-      {
-        "title": "AE-RAE",
-        "description": "Modèle hybride de sécurité IA combinant Autoencodeurs et Autoencodeurs Renforcés pour la détection d'attaques 0-day.",
-        "tech": [
-          "Autoencodeurs",
-          "Reinforcement Learning",
-          "Cybersécurité"
-        ],
-        "link": null,
-        "img": "/img/AE-RAE.png"
-      },
-      {
-        "title": "Elise.Automate",
-        "description": "Outil d'automatisation des tâches métier déployé dans de grandes institutions (Crédit Agricole, SNCF, Banque de France).",
-        "tech": [
-          "C#",
-          "Automatisation",
-          "Intégration API"
-        ],
-        "link": null,
-        "img": "/img/Automate.png"
-      },
-      {
-        "title": "Elise.BI",
-        "description": "Tableaux de bord Power BI pour le suivi documentaire et la productivité en temps réel.",
-        "tech": [
-          "Power BI",
-          "Analyse de données",
-          "SQL"
-        ],
-        "link": null,
-        "img": "/img/BI.png"
-      },
-      {
-        "title": "Musify",
-        "description": "Plateforme musicale sociale avec architecture MVC en PHP et panneau d'administration.",
-        "tech": [
-          "PHP",
-          "MVC",
-          "MySQL"
-        ],
-        "link": "https://github.com/WaelGhazel/Musify",
-        "img": "/img/musify.png"
-      }
-    ]
-  },
-  "services": {
-    "title": "Services",
-    "description": "Je fournis une expertise en Business Analysis, Solutions IA, Analyse de données et Collaboration de recherche.",
-    "items": [
-      {
-        "title": "Business Analysis",
-        "description": "Faire le pont entre les besoins métier et les solutions techniques pour optimiser les processus."
-      },
-      {
-        "title": "Solutions IA",
-        "description": "Conception et développement de systèmes intelligents adaptés aux besoins métier."
-      },
-      {
-        "title": "Analyse de données",
-        "description": "Extraction d'informations significatives à partir de jeux de données complexes."
-      },
-      {
-        "title": "Collaboration de recherche",
-        "description": "Partenariat sur des projets de recherche académiques et industriels en IA et Cybersécurité."
       }
     ]
   },
   "contact": {
-    "title": "Connectons-nous et construisons l'avenir",
-    "email": "Email",
-    "phone": "Appel",
-    "whatsapp": "WhatsApp"
+    "title": "Parlons-en",
+    "emailLabel": "Email",
+    "email": "mohamedwael.ghazel@gmail.com",
+    "phoneLabel": "Téléphone",
+    "phone": "+33 7 51 25 89 94",
+    "phoneHref": "tel:+33751258994",
+    "whatsapp": "https://wa.me/33751258994",
+    "cvEn": "Télécharger le CV (anglais)",
+    "cvFr": "Télécharger le CV (français)"
   }
 }
