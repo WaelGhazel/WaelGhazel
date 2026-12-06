@@ -1,6 +1,6 @@
 {
   "ui": {
-    "badge": "Ouvert aux opportunités en Europe",
+    "badge": "Ouvert à de nouvelles opportunités",
     "downloadCv": "Télécharger mon CV",
     "contactMe": "Me contacter",
     "cvFile": "CV/WaelGhazelFrançais.pdf",
@@ -18,15 +18,15 @@
   },
   "hero": {
     "name": "Wael Ghazel",
-    "title": "Ingénieur IA & Data appliquée · IA documentaire & sécurité par l'IA",
-    "subtitle": "Je conçois des automatisations documentaires OCR + LLM pour de grandes organisations françaises, et je publie des travaux de recherche sur la détection d'attaques par l'IA (Springer LNCS, 2026).",
-    "logistics": "Basé à Tunis · Mobile partout en Europe · Français & anglais"
+    "title": "Ingénieur en IA appliquée & Data · IA documentaire & cybersécurité par l’IA",
+    "subtitle": "Je conçois des automatisations documentaires OCR + LLM pour de grandes organisations françaises, et je publie des travaux de recherche sur la détection d’attaques par l’IA (Springer LNCS).",
+    "logistics": "IT Business Analyst chez NeoLedge · Doctorant au laboratoire CRISTAL, ENSI · Français, anglais, arabe"
   },
   "stats": [
     {
       "kind": "years",
       "value": "",
-      "label": "ans d'expérience en entreprise"
+      "label": "ans d’expérience en entreprise"
     },
     {
       "kind": "static",
@@ -36,7 +36,7 @@
     {
       "kind": "static",
       "value": "3",
-      "label": "langues : français, anglais, arabe"
+      "label": "langues : français, anglais, arabe"
     }
   ],
   "experienceStart": "2023-06",
@@ -55,11 +55,11 @@
   },
   "about": {
     "title": "À propos",
-    "text": "Je suis IT Business Analyst et ingénieur IA, spécialisé dans les systèmes documentaires d'entreprise. Chez NeoLedge, je transforme des besoins métier en automatisations concrètes : pipelines OCR et LLM qui lisent et classent les documents, outils C#, intégrations API et tableaux de bord BI, pour de grandes organisations françaises. En parallèle, je suis doctorant à l'ENSI (laboratoire CRISTAL), où je travaille sur la détection d'attaques connues et zero-day dans les systèmes Cloud of Things. J'aime les problèmes où se rencontrent la donnée, l'IA et les contraintes métier réelles.",
+    "text": "Je suis IT Business Analyst et ingénieur IA, spécialisé dans les systèmes documentaires d’entreprise. Chez NeoLedge, je transforme des besoins métier en automatisations concrètes : pipelines OCR et LLM qui lisent et classent les documents, outils C#, intégrations API et tableaux de bord BI, pour de grandes organisations françaises. En parallèle, je suis doctorant à l’ENSI (laboratoire CRISTAL), où je travaille sur la détection d’attaques connues et zero-day dans les systèmes Cloud of Things. J’aime les problèmes où se rencontrent la donnée, l’IA et les contraintes métier réelles.",
     "tiles": [
       {
-        "label": "Localisation",
-        "value": "Tunis, Tunisie"
+        "label": "Recherche",
+        "value": "Sécurité par l’IA pour le Cloud of Things, laboratoire CRISTAL (ENSI)"
       },
       {
         "label": "Langues",
@@ -67,11 +67,11 @@
       },
       {
         "label": "Statut",
-        "value": "IT Business Analyst (temps plein) et doctorant"
+        "value": "IT Business Analyst à temps plein et doctorant"
       },
       {
-        "label": "Recherche",
-        "value": "Postes Data & IA en Europe, doctorats financés"
+        "label": "Ce que je recherche",
+        "value": "Postes d’ingénieur Data & IA, doctorats financés"
       }
     ]
   },
@@ -80,16 +80,16 @@
     "items": [
       {
         "title": "IT Business Analyst",
-        "date": "Juin 2023 - Présent",
+        "date": "Juin 2023 – aujourd’hui",
         "company": "NeoLedge, Lille, France (à distance)",
         "highlights": [
-          "Conception de workflows d'extraction OCR + LLM qui transforment des documents métier non structurés en données structurées et indexées.",
-          "Développement d'outils d'automatisation C# et d'intégrations API entre les systèmes clients et la plateforme ECM.",
+          "Conception de workflows d’extraction OCR + LLM qui transforment des documents métier non structurés en données structurées et indexées.",
+          "Développement d’outils d’automatisation C# et d’intégrations API entre les systèmes clients et la plateforme ECM.",
           "Recueil des besoins, rédaction de spécifications techniques et chiffrage des workflows documentaires avec des clients français.",
-          "Création de tableaux de bord BI pour suivre la performance des workflows et l'utilisation du système.",
-          "Support en production, analyse d'incidents et assistance aux clients."
+          "Création de tableaux de bord BI pour suivre la performance des workflows et l’utilisation du système.",
+          "Support en production, analyse d’incidents et assistance aux clients."
         ],
-        "clientLine": "Clients : grandes organisations françaises de la banque, du ferroviaire et des transports publics.",
+        "clientLine": "Clients : de grandes organisations françaises de la banque, du ferroviaire et des transports publics.",
         "bullets": [
           "Analyse des besoins métiers, recueil des exigences, spécifications fonctionnelles et techniques, chiffrage pour workflows ECM et besoins clients",
           "Développement d’outils d’automatisation en C# pour optimiser le traitement documentaire et réduire les opérations manuelles",
@@ -98,7 +98,7 @@
           "Développement de tableaux de bord BI pour le suivi des performances et de l’utilisation des systèmes",
           "Traitement de données incluant flux d’import/export, manipulation et optimisation de bases de données",
           "Tests, validation, débogage et support en production des fonctionnalités et extensions",
-          "Support client : analyse d’incidents, diagnostic et résolution de problèmes en production, maintien de la continuité opérationnelle",
+          "Support client : analyse d’incidents, diagnostic et résolution de problèmes en production, maintien de la continuité opérationnelle",
           "Développement de solutions OCR pour l’extraction et le traitement automatique de documents",
           "Mise en place de pipelines d’extraction assistés par LLM pour structurer des documents non structurés",
           "Intégration de modules IA dans les workflows ECM pour classification et indexation automatique"
@@ -106,13 +106,13 @@
       },
       {
         "title": "Stagiaire Business Intelligence",
-        "date": "Fév 2022 - Mai 2022",
+        "date": "Févr. 2022 – mai 2022",
         "company": "MEDIANET, Ariana, Tunisie",
         "highlights": [
-          "Conception d'un data warehouse centralisant les données de plusieurs outils de gestion de projets.",
+          "Conception d’un data warehouse centralisant les données de plusieurs outils de gestion de projets.",
           "Développement de pipelines ETL Python pour extraire, nettoyer et charger des données hétérogènes.",
-          "Création de tableaux de bord BI sur la performance, la rentabilité et l'avancement des projets.",
-          "Déploiement d'une plateforme web Django donnant aux équipes projet l'accès aux tableaux de bord."
+          "Création de tableaux de bord BI sur la performance, la rentabilité et l’avancement des projets.",
+          "Déploiement d’une plateforme web Django donnant aux équipes projet l’accès aux tableaux de bord."
         ],
         "clientLine": "",
         "bullets": [
@@ -132,17 +132,25 @@
       "label": "Doctorat",
       "degree": "Doctorat en Intelligence Artificielle & Cybersécurité",
       "institution": "ENSI, Université de la Manouba (laboratoire CRISTAL)",
-      "date": "2025 - Présent",
-      "topic": "Sécurité adaptative et intelligente pour les environnements Cloud of Things : détection d'anomalies et défense multi-agents."
+      "date": "2025 – aujourd’hui",
+      "topic": "Sécurité adaptative et intelligente pour les environnements Cloud of Things : détection d’anomalies et défense multi-agents."
     },
     "publication": {
       "label": "Publication",
-      "title": "AI-driven identification of known and zero-day attacks in Cloud of Things systems",
-      "authors": "",
-      "venue": "CDVE 2026, Lecture Notes in Computer Science, Springer",
+      "title": "AI-Driven Identification of Known and Zero-Day Attacks in Cloud of Things System",
+      "authors": [
+        "Med Wael Ghazel",
+        "Cherif Ghazel",
+        "Leila Saidane"
+      ],
+      "venue": "Cooperative Design, Visualization, and Engineering (CDVE 2026). Lecture Notes in Computer Science, vol. 16928, p. 79–93. Springer, Cham, 2027.",
       "presented": "Présenté à CDVE 2026, Lüneburg, Allemagne, septembre 2026.",
-      "doi": "",
-      "doiLabel": "DOI"
+      "doi": "10.1007/978-3-032-37966-5_8",
+      "doiLabel": "DOI",
+      "selfIndex": 0,
+      "bibtex": "@inproceedings{ghazel2027aidriven,\n  author    = {Ghazel, Med Wael and Ghazel, Cherif and Saidane, Leila},\n  title     = {AI-Driven Identification of Known and Zero-Day Attacks in Cloud of Things System},\n  booktitle = {Cooperative Design, Visualization, and Engineering. CDVE 2026},\n  editor    = {Luo, Yuhua},\n  series    = {Lecture Notes in Computer Science},\n  volume    = {16928},\n  pages     = {79--93},\n  publisher = {Springer, Cham},\n  year      = {2027},\n  doi       = {10.1007/978-3-032-37966-5_8}\n}",
+      "citeLabel": "Citer (BibTeX)",
+      "copiedLabel": "BibTeX copié"
     },
     "ongoing": {
       "label": "Travaux en cours",
@@ -153,9 +161,9 @@
     "title": "Projets",
     "items": [
       {
-        "title": "IA documentaire : extraction OCR + LLM",
+        "title": "IA documentaire : extraction OCR + LLM",
         "type": "Professionnel",
-        "description": "Ma contribution à une plateforme ECM d'entreprise : pipelines OCR et LLM qui extraient, structurent, classent et indexent des documents métier non structurés dans les workflows clients.",
+        "description": "Ma contribution à une plateforme ECM d’entreprise : pipelines OCR et LLM qui extraient, structurent, classent et indexent des documents métier non structurés dans les workflows clients.",
         "tech": [
           "OCR",
           "LLM",
@@ -167,22 +175,22 @@
         "icon": "doc"
       },
       {
-        "title": "AE-RAE : détection d'attaques zero-day",
+        "title": "AE-RAE : détection d’attaques zero-day",
         "type": "Recherche",
-        "description": "Modèle de sécurité hybride combinant Autoencodeurs et Autoencodeurs renforcés pour détecter les attaques connues et zero-day dans les systèmes Cloud of Things. Publié à CDVE 2026 (Springer LNCS).",
+        "description": "Modèle de sécurité hybride combinant autoencodeurs et autoencodeurs renforcés pour détecter les attaques connues et zero-day dans les systèmes Cloud of Things. Publié à CDVE 2026 (Springer LNCS).",
         "tech": [
           "Autoencodeurs",
           "Apprentissage par renforcement",
           "Cybersécurité"
         ],
-        "link": "#research",
+        "link": "https://doi.org/10.1007/978-3-032-37966-5_8",
         "linkKind": "publication",
         "icon": "shield"
       },
       {
         "title": "TalentParse",
         "type": "Personnel",
-        "description": "Application web de recrutement basée sur l'IA. Extrait les informations clés des CV avec l'OCR et Gemma 3 (Ollama), puis évalue et classe les candidats.",
+        "description": "Application web de recrutement basée sur l’IA. Extrait les informations clés des CV avec l’OCR et Gemma 3 (Ollama), puis évalue et classe les candidats.",
         "tech": [
           "Gemma 3",
           "Ollama",
@@ -196,7 +204,7 @@
       {
         "title": "Tableaux de bord BI des workflows",
         "type": "Professionnel",
-        "description": "Ma contribution à une plateforme ECM d'entreprise : tableaux de bord Power BI qui suivent les flux documentaires, la performance des workflows et l'utilisation du système pour de grands clients.",
+        "description": "Ma contribution à une plateforme ECM d’entreprise : tableaux de bord Power BI qui suivent les flux documentaires, la performance des workflows et l’utilisation du système pour de grands clients.",
         "tech": [
           "Power BI",
           "SQL",
@@ -209,7 +217,7 @@
       {
         "title": "Data warehouse & plateforme BI",
         "type": "Stage",
-        "description": "Data warehouse centralisant plusieurs outils de gestion de projets, pipelines ETL Python, tableaux de bord BI sur la rentabilité et l'avancement des projets, et plateforme Django pour les équipes projet.",
+        "description": "Data warehouse centralisant plusieurs outils de gestion de projets, pipelines ETL Python, tableaux de bord BI sur la rentabilité et l’avancement des projets, et plateforme Django pour les équipes projet.",
         "tech": [
           "Python",
           "ETL",
@@ -226,7 +234,7 @@
         "description": "Architecture de sécurité multi-agents inspirée du système immunitaire pour le Cloud of Things, dans la continuité du modèle AE-RAE. Article en préparation.",
         "tech": [
           "Systèmes multi-agents",
-          "Détection d'anomalies",
+          "Détection d’anomalies",
           "Cloud of Things"
         ],
         "link": "#research",
@@ -277,10 +285,10 @@
           "Deep learning",
           "Apprentissage par renforcement (DQN)",
           "CNN",
-          "Détection d'anomalies",
+          "Détection d’anomalies",
           "TensorFlow",
           "PyTorch",
-          "Détection d'intrusion",
+          "Détection d’intrusion",
           "Détection zero-day",
           "Sécurité IoT / Cloud of Things",
           "Sécurité multi-agents"
@@ -288,7 +296,7 @@
         "usedIn": "AE-RAE, Simulation de sécurité multi-agents"
       },
       {
-        "name": "Data engineering & bases de données",
+        "name": "Ingénierie des données & bases de données",
         "pro": [
           "SQL",
           "SQL Server",
@@ -299,7 +307,7 @@
           "Modélisation des données"
         ],
         "research": [
-          "Python ETL",
+          "ETL en Python",
           "Pandas",
           "NumPy",
           "Data warehousing",
@@ -330,7 +338,7 @@
         "name": "Intégration",
         "pro": [
           "API REST",
-          "SOAP / web services",
+          "SOAP / services web",
           "Postman",
           "Ingestion FTP / CSV",
           "Orchestration inter-systèmes"
@@ -358,18 +366,18 @@
         "usedIn": "IA documentaire, TalentParse, Data warehouse & plateforme BI"
       },
       {
-        "name": "Business analysis & delivery",
+        "name": "Business analysis & conduite de projet",
         "pro": [
           "Recueil des besoins",
           "Spécifications fonctionnelles & techniques",
           "Chiffrage",
-          "Analyse d'impact",
+          "Analyse d’impact",
           "Recette & validation des livraisons",
           "Ateliers clients",
           "Modélisation des processus",
           "Agile Scrum",
           "Jira",
-          "Gestion d'incidents & MCO"
+          "Gestion d’incidents & MCO"
         ],
         "research": [
           "CRISP-DM"
@@ -385,7 +393,7 @@
           "Linux",
           "Oracle Cloud (OCI)",
           "Claude Code",
-          "Workflows d'agents"
+          "Workflows d’agents"
         ],
         "usedIn": ""
       }
@@ -398,20 +406,20 @@
     "items": [
       {
         "degree": "Doctorat en Intelligence Artificielle & Cybersécurité",
-        "date": "2025 - Présent",
+        "date": "2025 – aujourd’hui",
         "institution": "ENSI",
         "description": "Recherche axée sur les solutions de sécurité adaptatives pour les systèmes distribués et le Cloud of Things."
       },
       {
         "degree": "Master en Intelligence Artificielle",
-        "date": "2022 - 2024",
-        "institution": "École Supérieure de l'Économie Numérique, Manouba",
-        "description": "Master en Intelligence Artificielle (Recherche) axé sur l'optimisation, le deep learning et le reinforcement learning."
+        "date": "2022 – 2024",
+        "institution": "École Supérieure de l’Économie Numérique, Manouba",
+        "description": "Master en Intelligence Artificielle (Recherche) axé sur l’optimisation, le deep learning et le reinforcement learning."
       },
       {
         "degree": "Licence en Business Intelligence",
-        "date": "2019 - 2022",
-        "institution": "École Supérieure de l'Économie Numérique, Manouba",
+        "date": "2019 – 2022",
+        "institution": "École Supérieure de l’Économie Numérique, Manouba",
         "description": "Cours de spécialisation en analyse de données et business intelligence."
       }
     ]
@@ -420,34 +428,34 @@
     "title": "Certifications",
     "items": [
       {
-        "title": "Certificat Professionnel Google Data Analytics",
+        "title": "Certificat professionnel Google Data Analytics",
         "issuer": "Google",
-        "date": "Mar 2022",
+        "date": "Mars 2022",
         "link": "https://coursera.org/verify/professional-cert/EPV3LFNBUEL6"
       },
       {
         "title": "Mining Quality Prediction Using Machine & Deep Learning",
         "issuer": "Coursera",
-        "date": "Oct 2022",
+        "date": "Oct. 2022",
         "link": "https://coursera.org/verify/QEDAW9B7UH2N"
       },
       {
         "title": "Mastering Data Analysis with Pandas",
         "issuer": "Coursera",
-        "date": "Oct 2022",
+        "date": "Oct. 2022",
         "link": "https://coursera.org/verify/BN7SAED5PTB6"
       },
       {
         "title": "Python for Data Visualization: Matplotlib & Seaborn",
         "issuer": "Coursera",
-        "date": "Oct 2022",
+        "date": "Oct. 2022",
         "link": "https://coursera.org/verify/ZVEWP2VB5NGQ"
       }
     ]
   },
   "contact": {
     "title": "Parlons-en",
-    "emailLabel": "Email",
+    "emailLabel": "E-mail",
     "email": "mohamedwael.ghazel@gmail.com",
     "phoneLabel": "Téléphone",
     "phone": "+33 7 51 25 89 94",
