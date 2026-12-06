@@ -3,7 +3,6 @@
     "badge": "Ouvert à de nouvelles opportunités",
     "downloadCv": "Télécharger mon CV",
     "contactMe": "Me contacter",
-    "cvFile": "CV/WaelGhazelFrançais.pdf",
     "seePublication": "Voir la publication",
     "viewCode": "Voir sur GitHub",
     "seeResearch": "Voir la recherche",
@@ -14,7 +13,74 @@
     "menu": "Ouvrir le menu",
     "closeMenu": "Fermer le menu",
     "switchLang": "View the site in English",
-    "rights": "Tous droits réservés."
+    "rights": "Tous droits réservés.",
+    "readCaseStudy": "Lire l’étude de cas",
+    "context": "Contexte",
+    "problem": "Problème",
+    "built": "Ce que j’ai réalisé",
+    "role": "Mon rôle",
+    "howItWorks": "Fonctionnement",
+    "stack": "Technologies",
+    "links": "Liens",
+    "nextProject": "Projet suivant",
+    "allProjects": "Tous les projets",
+    "fullResearch": "Page recherche complète",
+    "talks": "Présentations",
+    "talkText": "Présenté à CDVE 2026, Lüneburg, Allemagne, septembre 2026.",
+    "bibtex": "BibTeX",
+    "privateArea": "Espace privé",
+    "backHome": "Retour à l’accueil",
+    "backToTop": "Haut de page",
+    "notFoundTitle": "Page introuvable",
+    "notFoundText": "Cette page n’existe pas. Elle a peut-être été déplacée.",
+    "sectionLink": "Lien vers cette section",
+    "type": "Type",
+    "year": "Année",
+    "cv": {
+      "title": "Télécharger mon CV",
+      "intro": "Mon CV est partagé sur demande. Saisissez le code d’accès que je vous ai envoyé, ou demandez-le ci-dessous.",
+      "unlock": "Déverrouiller et télécharger",
+      "request": "Demander le CV",
+      "close": "Fermer",
+      "noAccess": "Ce code ne donne pas accès au CV. Demandez-moi l’accès."
+    },
+    "vault": {
+      "title": "Espace privé",
+      "intro": "Mon CV, mon dossier académique et mes lettres de recommandation sont partagés sur demande. Saisissez le code d’accès que je vous ai envoyé, ou faites une demande ci-dessous.",
+      "passcode": "Code d’accès",
+      "unlock": "Déverrouiller",
+      "unlocking": "Déverrouillage…",
+      "wrong": "Code incorrect",
+      "request": "Demander l’accès",
+      "lock": "Verrouiller",
+      "download": "Télécharger",
+      "notReady": "L’espace privé n’est pas encore ouvert. Merci de demander l’accès par e-mail.",
+      "openDoc": "Choisissez un document",
+      "loadError": "Ce document n’a pas pu être ouvert.",
+      "groups": {
+        "cv": "CV & lettres de motivation",
+        "academic": "Dossier académique : diplômes, relevés de notes, traductions anglaises",
+        "letters": "Lettres de recommandation"
+      },
+      "moreTitle": "Aussi disponible sur demande",
+      "addPasscode": "Vous avez un autre code ?",
+      "nothingNew": "Ce code n’ouvre rien de plus.",
+      "tooMany": "Trop de tentatives. Merci de patienter 15 minutes."
+    },
+    "request": {
+      "title": "Demander l’accès",
+      "intro": "Dites-moi qui vous êtes et ce dont vous avez besoin. Je vous répondrai par e-mail avec un code d’accès.",
+      "name": "Votre nom",
+      "email": "E-mail",
+      "org": "Entreprise ou établissement",
+      "groups": "Que souhaitez-vous consulter ?",
+      "message": "Message (facultatif)",
+      "send": "Envoyer la demande",
+      "sending": "Envoi…",
+      "sent": "Merci, votre demande a bien été envoyée. Je vous répondrai par e-mail.",
+      "error": "La demande n’a pas pu être envoyée. Merci de m’écrire directement.",
+      "pickOne": "Choisissez au moins un élément."
+    }
   },
   "hero": {
     "name": "Wael Ghazel",
@@ -174,7 +240,26 @@
         ],
         "link": "",
         "linkKind": "",
-        "icon": "doc"
+        "icon": "doc",
+        "slug": "document-ai",
+        "year": "2023 – aujourd’hui",
+        "context": "Une plateforme ECM d’entreprise traite de forts volumes de documents métier pour de grandes organisations françaises de la banque, du ferroviaire et des transports publics. Chaque document doit être lu, classé et indexé avant d’entrer dans un workflow.",
+        "problem": "L’indexation manuelle de documents non structurés est lente, source d’erreurs et ne suit pas les volumes. Les modèles fixes cassent dès que la mise en page change.",
+        "built": [
+          "Outils basés sur l’OCR qui extraient le texte et les champs clés des documents entrants",
+          "Workflows d’extraction assistés par LLM qui transforment le contenu non structuré en données structurées et validées",
+          "Modules IA intégrés aux workflows ECM pour la classification et l’indexation automatiques",
+          "Outils d’automatisation C# et intégrations API REST entre les systèmes clients et la plateforme"
+        ],
+        "role": "Business analysis avec le client (besoins, spécifications, chiffrage), développement des outils C# et des intégrations, paramétrage des workflows, tests, recette et support en production.",
+        "flow": [
+          "Documents entrants",
+          "OCR",
+          "Extraction par LLM",
+          "Règles métier & validation",
+          "Indexation dans le workflow ECM"
+        ],
+        "paper": ""
       },
       {
         "title": "AE-RAE : détection d’attaques zero-day",
@@ -185,9 +270,27 @@
           "Apprentissage par renforcement",
           "Cybersécurité"
         ],
-        "link": "https://doi.org/10.1007/978-3-032-37966-5_8",
-        "linkKind": "publication",
-        "icon": "shield"
+        "link": "",
+        "linkKind": "",
+        "icon": "shield",
+        "slug": "ae-rae",
+        "year": "2025 – 2026",
+        "context": "Les systèmes Cloud of Things relient un grand nombre d’objets connectés hétérogènes à des services cloud, ce qui élargit la surface d’attaque.",
+        "problem": "La détection d’intrusion par signatures ne reconnaît que les attaques déjà connues. Les attaques zero-day passent inaperçues.",
+        "built": [
+          "AE-RAE, un modèle hybride combinant autoencodeurs et autoencodeurs renforcés",
+          "Identification des attaques connues et zero-day dans un même modèle",
+          "Évaluation expérimentale sur du trafic réseau Cloud of Things",
+          "Article publié dans Springer LNCS (CDVE 2026) et présenté à la conférence"
+        ],
+        "role": "Recherche doctorale au laboratoire CRISTAL (ENSI) : conception du modèle, implémentation, expérimentations et rédaction, en premier auteur.",
+        "flow": [
+          "Trafic réseau CoT",
+          "Prétraitement",
+          "Modèle hybride AE-RAE",
+          "Attaque connue / zero-day / normal"
+        ],
+        "paper": "https://doi.org/10.1007/978-3-032-37966-5_8"
       },
       {
         "title": "TalentParse",
@@ -201,7 +304,26 @@
         ],
         "link": "https://github.com/WaelGhazel/TalentParse",
         "linkKind": "github",
-        "icon": "cv"
+        "icon": "cv",
+        "slug": "talentparse",
+        "year": "Projet personnel",
+        "context": "Les recruteurs passent beaucoup de temps à lire des CV aux formats très variés, souvent des PDF scannés.",
+        "problem": "Extraire les mêmes informations clés de chaque CV et comparer les candidats équitablement est un travail manuel répétitif.",
+        "built": [
+          "Étape OCR qui lit les CV, y compris les fichiers scannés",
+          "Extraction d’informations avec Gemma 3 exécuté en local via Ollama",
+          "Évaluation et mise en correspondance des candidats avec le poste",
+          "Interface web pour déposer les CV et consulter le classement"
+        ],
+        "role": "Projet personnel : conception, développement et mise en place du LLM local.",
+        "flow": [
+          "CV déposés",
+          "OCR",
+          "Extraction Gemma 3 (Ollama)",
+          "Évaluation & matching",
+          "Classement des candidats"
+        ],
+        "paper": ""
       },
       {
         "title": "Tableaux de bord BI des workflows",
@@ -214,7 +336,25 @@
         ],
         "link": "",
         "linkKind": "",
-        "icon": "bi"
+        "icon": "bi",
+        "slug": "workflow-bi-dashboards",
+        "year": "2023 – aujourd’hui",
+        "context": "Les grands clients d’une plateforme ECM d’entreprise doivent suivre au quotidien la performance de leurs workflows documentaires.",
+        "problem": "Sans tableaux de bord, les équipes n’avaient pas de vue commune sur les flux documentaires, les goulots d’étranglement ou l’utilisation du système.",
+        "built": [
+          "Tableaux de bord Power BI sur les flux documentaires et la performance des workflows",
+          "Suivi de l’utilisation du système pour les équipes d’exploitation",
+          "Préparation des données en SQL à partir des bases de la plateforme",
+          "Définition des KPI avec les équipes métier"
+        ],
+        "role": "Conception des KPI avec le client, préparation des données en SQL, conception et livraison des tableaux de bord.",
+        "flow": [
+          "Bases de données ECM",
+          "Extraction SQL",
+          "Modèle de données & KPI",
+          "Tableaux de bord Power BI"
+        ],
+        "paper": ""
       },
       {
         "title": "Data warehouse & plateforme BI",
@@ -228,7 +368,26 @@
         ],
         "link": "",
         "linkKind": "",
-        "icon": "dw"
+        "icon": "dw",
+        "slug": "data-warehouse-bi-platform",
+        "year": "2022 (stage)",
+        "context": "MEDIANET, société de services numériques en Tunisie, gérait ses projets dans plusieurs outils de gestion de projets.",
+        "problem": "Les données projet étaient dispersées entre les outils : impossible de suivre la performance et la rentabilité au même endroit.",
+        "built": [
+          "Data warehouse centralisant les données de plusieurs outils de gestion de projets",
+          "Pipelines ETL Python pour extraire, nettoyer et charger des données hétérogènes",
+          "Tableaux de bord BI sur la performance, la rentabilité et l’avancement des projets",
+          "Plateforme web Django donnant aux équipes projet l’accès aux tableaux de bord"
+        ],
+        "role": "Réalisation de bout en bout en tant que stagiaire BI : modélisation, ETL, tableaux de bord et plateforme web.",
+        "flow": [
+          "Outils de gestion de projets",
+          "ETL Python",
+          "Data warehouse",
+          "Tableaux de bord BI",
+          "Plateforme Django"
+        ],
+        "paper": ""
       },
       {
         "title": "Simulation de sécurité multi-agents",
@@ -239,9 +398,27 @@
           "Détection d’anomalies",
           "Cloud of Things"
         ],
-        "link": "#research",
-        "linkKind": "research",
-        "icon": "agents"
+        "link": "",
+        "linkKind": "",
+        "icon": "agents",
+        "slug": "multi-agent-security",
+        "year": "En cours",
+        "context": "Un modèle de détection unique ne voit qu’une partie d’un système Cloud of Things distribué.",
+        "problem": "La sécurité doit s’adapter sur de nombreux équipements et nœuds edge, et continuer à fonctionner quand certains composants se trompent ou sont compromis.",
+        "built": [
+          "Architecture de sécurité multi-agents inspirée du système immunitaire pour le Cloud of Things",
+          "Agents s’appuyant sur le modèle de détection AE-RAE",
+          "Coordination entre agents pour aboutir à une décision commune",
+          "Environnement de simulation pour évaluer l’architecture"
+        ],
+        "role": "Recherche doctorale au laboratoire CRISTAL (ENSI). Article en préparation.",
+        "flow": [
+          "Agents edge",
+          "Détection AE-RAE",
+          "Coordination des agents",
+          "Décision commune & réponse"
+        ],
+        "paper": ""
       }
     ]
   },

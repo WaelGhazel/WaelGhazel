@@ -1,0 +1,46 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Public visitor API: unlock, documents, access requests.
+  "name": "wael-vault",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  // worker-mailer (Gmail SMTP) needs Node compatibility.
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "rules": [{ "type": "Text", "globs": ["**/*.html"], "fallthrough": true }],
+  "kv_namespaces": [
+    { "binding": "DOCS", "id": "194f42310c2f49ac891c9d8831d85033" },
+    { "binding": "CODES", "id": "65f8d7bf04c648fba78bd8f4e9632c6d" }
+  ],
+  "vars": {
+    "ROLE": "public",
+    // Sites allowed to call the API from a browser.
+    "ALLOWED_ORIGINS": "https://waelghazel.github.io,http://localhost:4173,http://localhost:3000",
+    // Link to the admin page, put in the "new request" email. Filled after the first deploy.
+    "ADMIN_URL": "https://wael-vault-admin.wael-vault.workers.dev/admin"
+  },
+  "observability": { "enabled": true },
+  // Secrets (never in this file), on both Workers (add --env admin for the admin one):
+  //   SIGNING_KEY (public only), ADMIN_EMAIL, GMAIL_APP_PASSWORD
+
+  "env": {
+    // Admin page: deploy with `npx wrangler deploy --env admin`, then turn on Cloudflare Access
+    // for its workers.dev address (Workers → wael-vault-admin → Settings → Domains & Routes).
+    "admin": {
+      "name": "wael-vault-admin",
+      "workers_dev": true,
+      "preview_urls": false,
+      "kv_namespaces": [
+        { "binding": "DOCS", "id": "194f42310c2f49ac891c9d8831d85033" },
+        { "binding": "CODES", "id": "65f8d7bf04c648fba78bd8f4e9632c6d" }
+      ],
+      "vars": {
+        "ROLE": "admin",
+        // ADMIN_EMAIL is a secret: `npx wrangler secret put ADMIN_EMAIL --env admin`
+        "ACCESS_TEAM_DOMAIN": "long-river-009d.cloudflareaccess.com",
+        "ACCESS_AUD": "a8e4f8ad93111f568b35dedeb17c605aa44b0d9ac6922c19d6743c50c641ee4b"
+      }
+    }
+  }
+}

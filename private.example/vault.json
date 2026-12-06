@@ -1,0 +1,32 @@
+{
+  "sections": [
+    {
+      "title": { "en": "CV & cover letters", "fr": "CV & lettres de motivation" },
+      "access": "cv",
+      "items": [
+        {
+          "id": "cv-en",
+          "title": { "en": "CV (English)", "fr": "CV (anglais)" },
+          "kind": "pdf",
+          "src": "files/cv-en.pdf",
+          "name": "Wael-Ghazel-CV-EN.pdf",
+          "watermark": false
+        }
+      ]
+    },
+    {
+      "title": { "en": "Academic record", "fr": "Parcours académique" },
+      "access": "academic",
+      "items": [
+        { "title": "Master's diploma", "kind": "pdf", "src": "files/master-diploma.pdf", "name": "Wael-Ghazel-Master-Diploma.pdf" }
+      ]
+    },
+    {
+      "title": { "en": "Recommendation letters", "fr": "Lettres de recommandation" },
+      "access": "letters",
+      "items": [
+        { "title": "Letter from <referee>", "kind": "pdf", "src": "files/letter-1.pdf" }
+      ]
+    }
+  ]
+}
