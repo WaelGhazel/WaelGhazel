@@ -1,6 +1,6 @@
 {
   "ui": {
-    "badge": "Open to roles in Europe",
+    "badge": "Open to new opportunities",
     "downloadCv": "Download CV",
     "contactMe": "Contact me",
     "cvFile": "CV/WaelGhazelEnglish.pdf",
@@ -19,8 +19,8 @@
   "hero": {
     "name": "Wael Ghazel",
     "title": "Applied AI & Data Engineer · Document AI & AI Security",
-    "subtitle": "I build OCR + LLM document automation for major French organizations, and I publish research on AI-based attack detection (Springer LNCS, 2026).",
-    "logistics": "Based in Tunis · Open to relocation across Europe · French & English"
+    "subtitle": "I build OCR + LLM document automation for major French organizations, and I publish research on AI-based attack detection (Springer LNCS).",
+    "logistics": "IT Business Analyst at NeoLedge · PhD researcher at CRISTAL Lab, ENSI · French, English, Arabic"
   },
   "stats": [
     {
@@ -58,8 +58,8 @@
     "text": "I'm an IT Business Analyst and AI engineer working on enterprise document systems. At NeoLedge I turn business needs into working automation: OCR and LLM pipelines that read and classify documents, C# tools, API integrations and BI dashboards, for large French organizations. In parallel I'm a PhD researcher at ENSI (CRISTAL Lab), where I work on detecting known and zero-day attacks in Cloud of Things systems. I like problems where data, AI and real business constraints meet.",
     "tiles": [
       {
-        "label": "Location",
-        "value": "Tunis, Tunisia"
+        "label": "Research",
+        "value": "AI security for Cloud of Things, CRISTAL Lab (ENSI)"
       },
       {
         "label": "Languages",
@@ -71,7 +71,7 @@
       },
       {
         "label": "Looking for",
-        "value": "Data & AI roles in Europe, funded PhD positions"
+        "value": "Data & AI engineering roles, funded PhD positions"
       }
     ]
   },
@@ -138,12 +138,20 @@
     },
     "publication": {
       "label": "Publication",
-      "title": "AI-driven identification of known and zero-day attacks in Cloud of Things systems",
-      "authors": "",
-      "venue": "CDVE 2026, Lecture Notes in Computer Science, Springer",
+      "title": "AI-Driven Identification of Known and Zero-Day Attacks in Cloud of Things System",
+      "authors": [
+        "Med Wael Ghazel",
+        "Cherif Ghazel",
+        "Leila Saidane"
+      ],
+      "venue": "Cooperative Design, Visualization, and Engineering (CDVE 2026). Lecture Notes in Computer Science, vol. 16928, pp. 79–93. Springer, Cham, 2027.",
       "presented": "Presented at CDVE 2026, Lüneburg, Germany, September 2026.",
-      "doi": "",
-      "doiLabel": "DOI"
+      "doi": "10.1007/978-3-032-37966-5_8",
+      "doiLabel": "DOI",
+      "selfIndex": 0,
+      "bibtex": "@inproceedings{ghazel2027aidriven,\n  author    = {Ghazel, Med Wael and Ghazel, Cherif and Saidane, Leila},\n  title     = {AI-Driven Identification of Known and Zero-Day Attacks in Cloud of Things System},\n  booktitle = {Cooperative Design, Visualization, and Engineering. CDVE 2026},\n  editor    = {Luo, Yuhua},\n  series    = {Lecture Notes in Computer Science},\n  volume    = {16928},\n  pages     = {79--93},\n  publisher = {Springer, Cham},\n  year      = {2027},\n  doi       = {10.1007/978-3-032-37966-5_8}\n}",
+      "citeLabel": "Cite (BibTeX)",
+      "copiedLabel": "BibTeX copied"
     },
     "ongoing": {
       "label": "Ongoing work",
@@ -176,7 +184,7 @@
           "Reinforcement Learning",
           "Cybersecurity"
         ],
-        "link": "#research",
+        "link": "https://doi.org/10.1007/978-3-032-37966-5_8",
         "linkKind": "publication",
         "icon": "shield"
       },

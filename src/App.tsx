@@ -32,6 +32,8 @@ import {
   BookOpen,
   ShieldCheck,
   UserSearch,
+  Quote,
+  Check,
 } from 'lucide-react';
 import { motion, AnimatePresence, MotionConfig } from 'motion/react';
 import enData from './data/en.json';
@@ -80,6 +82,7 @@ export default function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('hero');
   const [expanded, setExpanded] = useState<Record<number, boolean>>({});
+  const [copied, setCopied] = useState(false);
 
   const content: Content = lang === 'en' ? enData : frData;
   const sectionIds = Object.keys(content.sidebar.nav);
@@ -393,19 +396,38 @@ export default function App() {
               <div className="glass-card border-accent/30 lg:col-span-2">
                 <span className="badge">{publication.label}</span>
                 <h3 className="mt-4 text-2xl font-bold leading-snug">{publication.title}</h3>
-                {publication.authors && <p className="mt-2 text-text-dim">{publication.authors}</p>}
+                <p className="mt-3 text-text-dim">
+                  {publication.authors.map((name, i) => (
+                    <span key={i}>
+                      {i > 0 && ', '}
+                      {i === publication.selfIndex ? <strong className="font-bold text-white">{name}</strong> : name}
+                    </span>
+                  ))}
+                </p>
                 <p className="mt-2 font-medium text-accent">{publication.venue}</p>
                 <p className="mt-2 text-sm text-text-dim">{publication.presented}</p>
-                {publication.doi && (
+                <div className="mt-6 flex flex-wrap gap-3">
                   <a
                     href={`https://doi.org/${publication.doi}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn-primary mt-6 inline-flex items-center gap-2"
+                    className="btn-primary inline-flex items-center gap-2"
                   >
                     <BookOpen size={16} /> {publication.doiLabel}: {publication.doi}
                   </a>
-                )}
+                  <button
+                    onClick={() => {
+                      navigator.clipboard?.writeText(publication.bibtex).then(() => {
+                        setCopied(true);
+                        setTimeout(() => setCopied(false), 2000);
+                      });
+                    }}
+                    className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3 font-bold transition-all hover:border-accent hover:text-accent"
+                  >
+                    {copied ? <Check size={16} /> : <Quote size={16} />}
+                    {copied ? publication.copiedLabel : publication.citeLabel}
+                  </button>
+                </div>
               </div>
               <div className="glass-card">
                 <span className="badge">{content.research.phd.label}</span>
