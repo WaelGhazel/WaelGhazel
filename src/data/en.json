@@ -501,8 +501,10 @@
         "pro": [
           "SQL",
           "SQL Server",
+          "SQL Server Management Studio",
+          "Azure Data Factory",
+          "Microsoft Fabric",
           "ETL design",
-          "Talend",
           "Data cleaning & deduplication",
           "Data quality",
           "Data modelling"
@@ -587,7 +589,10 @@
       },
       {
         "name": "Cloud, DevOps & tooling",
-        "pro": [],
+        "pro": [
+          "Azure DevOps",
+          "Azure VMs"
+        ],
         "research": [
           "Docker",
           "Git",

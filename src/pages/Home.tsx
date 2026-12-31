@@ -48,10 +48,10 @@ export default function Home() {
               width={1280}
               height={720}
               fetchPriority="high"
-              className="h-full w-full object-cover object-right opacity-40 md:object-center"
+              className="h-full w-full object-cover object-right opacity-60 md:object-center"
             />
           </picture>
-          <div className="absolute inset-0 bg-gradient-to-r from-bg-dark via-bg-dark/80 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-bg-dark via-bg-dark/60 to-transparent" />
         </div>
 
         <motion.div initial={{ y: 12 }} animate={{ y: 0 }} transition={{ duration: 0.3 }} className="relative z-10">
