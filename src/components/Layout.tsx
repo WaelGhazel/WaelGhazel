@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ComponentType, type MouseEvent, type ReactNode } from 'react';
+import { useEffect, useState, type ComponentType, type MouseEvent, type ReactNode } from 'react';
 import { Link, Outlet, useLocation, useNavigate } from 'react-router';
 import {
   Github,
@@ -23,6 +23,7 @@ import { CONTENT, SITE, asset, localPath, otherLangPath, track, type Lang } from
 import { getMeta } from '../lib/seo';
 import { BackToTop } from './ui';
 import { CvButton } from './CvButton';
+import { CookieBanner, CookieSettings } from './CookieBanner';
 
 const navIcons: Record<string, ComponentType<{ size?: number }>> = {
   hero: Home,
@@ -51,7 +52,6 @@ export default function Layout({ lang }: { lang: Lang }) {
   const navigate = useNavigate();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('hero');
-  const firstRender = useRef(true);
 
   const homePath = localPath(lang, '/');
   const isHome = location.pathname === homePath || location.pathname === homePath.replace(/\/$/, '');
@@ -63,13 +63,11 @@ export default function Layout({ lang }: { lang: Lang }) {
         ? 'vault'
         : null;
 
-  // Title, language and analytics on every navigation; scroll to the hash target or the top.
+  // Title and language on every navigation; scroll to the hash target or the top.
   useEffect(() => {
     const meta = getMeta(location.pathname.endsWith('/') ? location.pathname : `${location.pathname}/`);
     document.title = meta.title;
     document.documentElement.lang = lang;
-    if (!firstRender.current) window.goatcounter?.count({ path: location.pathname + location.search });
-    firstRender.current = false;
     setIsMenuOpen(false);
     const id = location.hash.slice(1);
     if (id) requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView());
@@ -316,12 +314,16 @@ export default function Layout({ lang }: { lang: Lang }) {
                       © <span suppressHydrationWarning>{new Date().getFullYear()}</span> {SITE.fullName}. <br />
                       {c.ui.rights}
                     </p>
+                    <div>
+                      <CookieSettings />
+                    </div>
                   </div>
                 </div>
               </div>
             </section>
           </main>
           <BackToTop />
+          <CookieBanner />
         </div>
       </MotionConfig>
     </LangProvider>

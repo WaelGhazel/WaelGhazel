@@ -112,9 +112,6 @@ function headFor(path) {
     `<meta name="twitter:image" content="${image}">`,
     SITE.googleSiteVerification ? `<meta name="google-site-verification" content="${esc(SITE.googleSiteVerification)}">` : '',
     ...m.jsonLd.map(o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`),
-    SITE.goatcounter
-      ? `<script data-goatcounter="https://${esc(SITE.goatcounter)}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>`
-      : '',
   ];
   return { meta: m, head: tags.filter(Boolean).join('\n  ') };
 }

@@ -94,8 +94,9 @@ Notes:
 
 In `src/data/site.json`:
 
-- `goatcounter`: your GoatCounter code (the `xxx` in `xxx.goatcounter.com`). Empty = no analytics.
-  Events counted: CV downloads, paper DOI clicks, project pages, contact and social clicks,
+- `googleAnalytics`: the Google Analytics measurement ID (`G-...`). Empty = no analytics, no banner.
+  Google's script loads only after a visitor accepts the cookie banner, and only on the live site.
+  Page changes are counted by GA's "Enhanced measurement" (keep it on). Events counted: CV downloads, paper DOI clicks, project pages, contact and social clicks,
   vault unlocks as `vault_unlocked_<groups>`, access requests as `vault_request_<groups>`.
 - `googleSiteVerification`: the content of Google Search Console's HTML-tag verification.
 

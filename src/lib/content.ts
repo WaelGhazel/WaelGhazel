@@ -58,13 +58,4 @@ export function formatPeriod(p: Period, lang: Lang, present: string): string {
   return text.charAt(0).toUpperCase() + text.slice(1);
 }
 
-declare global {
-  interface Window {
-    goatcounter?: { count: (vars: { path: string; title?: string; event?: boolean }) => void };
-  }
-}
-
-/** Send a GoatCounter event when analytics is configured; does nothing otherwise. */
-export function track(event: string) {
-  if (typeof window !== 'undefined') window.goatcounter?.count({ path: event, title: event, event: true });
-}
+export { track } from './analytics';

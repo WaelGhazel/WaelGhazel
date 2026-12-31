@@ -14,6 +14,14 @@
     "closeMenu": "Fermer le menu",
     "switchLang": "View the site in English",
     "rights": "Tous droits réservés.",
+    "cookies": {
+      "label": "Choix des cookies",
+      "text": "Puis-je utiliser les cookies Google Analytics pour compter les visites et voir quelles pages sont utiles ? Ils ne sont déposés que si vous acceptez.",
+      "more": "Comment Google utilise ces données",
+      "accept": "Accepter",
+      "decline": "Refuser",
+      "settings": "Gérer les cookies"
+    },
     "readCaseStudy": "Lire l’étude de cas",
     "context": "Contexte",
     "problem": "Problème",
