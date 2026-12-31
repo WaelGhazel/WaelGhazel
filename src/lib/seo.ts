@@ -10,6 +10,9 @@ export type PageMeta = {
   jsonLd: object[];
 };
 
+/** Portrait shown on the home page, also listed in the image sitemap. */
+export const PORTRAIT_URL = `${SITE_URL}/wael-ghazel.jpg`;
+
 const PAPER_DOI = '10.1007/978-3-032-37966-5_8';
 
 /** Every public route, in both languages (router paths, without the base path). */
@@ -31,10 +34,10 @@ function personLd(lang: Lang) {
   return {
     '@context': 'https://schema.org',
     '@type': 'Person',
-    name: SITE.fullName,
-    alternateName: SITE.name,
+    name: SITE.name,
+    alternateName: [SITE.fullName, 'Med Wael Ghazel'],
     url: `${SITE_URL}/`,
-    image: `${SITE_URL}/profile.jpg`,
+    image: PORTRAIT_URL,
     jobTitle: c.hero.title,
     worksFor: { '@type': 'Organization', name: 'NeoLedge' },
     alumniOf: [
@@ -42,7 +45,7 @@ function personLd(lang: Lang) {
       { '@type': 'CollegeOrUniversity', name: 'ESEN, University of Manouba' },
     ],
     knowsLanguage: ['fr', 'en', 'ar'],
-    sameAs: [SITE.linkedin, SITE.github],
+    sameAs: [SITE.linkedin, SITE.github, SITE.medium, SITE.scholar, SITE.orcid],
   };
 }
 
@@ -90,8 +93,13 @@ export function getMeta(path: string): PageMeta {
   if (enPath === '/research/') {
     return {
       ...base,
-      title: lang === 'en' ? `Research & Publications | ${name}` : `Recherche & publications | ${name}`,
-      description: `${c.research.phd.topic} ${c.research.publication.title} (CDVE 2026, Springer LNCS).`,
+      title: lang === 'en'
+          ? `AI security research: zero-day attack detection | ${name}`
+          : `Recherche en sécurité par l’IA : détection zero-day | ${name}`,
+      description:
+        lang === 'en'
+          ? `PhD research by ${name} at CRISTAL Lab (ENSI): detecting known and zero-day attacks in Cloud of Things systems, with a paper in Springer LNCS (CDVE 2026).`
+          : `Recherche doctorale de ${name} au laboratoire CRISTAL (ENSI) : détection d’attaques connues et zero-day en Cloud of Things, article Springer LNCS (CDVE 2026).`,
       ogType: 'article',
       jsonLd: [paperLd()],
     };
@@ -104,8 +112,8 @@ export function getMeta(path: string): PageMeta {
   if (project) {
     return {
       ...base,
-      title: `${project.title} | ${name}`,
-      description: project.context.split('. ')[0].replace(/\.?$/, '.'),
+      title: `${project.metaTitle} | ${name}`,
+      description: project.metaDescription,
       ogType: 'article',
     };
   }

@@ -3,7 +3,7 @@ import { renderToString } from 'react-dom/server';
 import { StaticRouter } from 'react-router';
 import App from './App.tsx';
 import { BASENAME, CONTENT, SITE } from './lib/content';
-import { allRoutes, getMeta, alternatePaths, absoluteUrl } from './lib/seo';
+import { allRoutes, getMeta, alternatePaths, absoluteUrl, PORTRAIT_URL } from './lib/seo';
 
 export function render(path: string): string {
   return renderToString(
@@ -13,4 +13,4 @@ export function render(path: string): string {
   );
 }
 
-export { allRoutes, getMeta, alternatePaths, absoluteUrl, CONTENT, SITE };
+export { allRoutes, getMeta, alternatePaths, absoluteUrl, PORTRAIT_URL, CONTENT, SITE };

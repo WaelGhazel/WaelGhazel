@@ -1,6 +1,6 @@
 {
   "ui": {
-    "badge": "Open to new opportunities",
+    "badge": "Let’s connect",
     "downloadCv": "Download CV",
     "contactMe": "Contact me",
     "seePublication": "See publication",
@@ -128,7 +128,8 @@
   },
   "about": {
     "title": "About",
-    "text": "I'm an IT Business Analyst and AI engineer working on enterprise document systems. At NeoLedge I turn business needs into working automation: OCR and LLM pipelines that read and classify documents, C# tools, API integrations and BI dashboards, for large French organizations. In parallel I'm a PhD researcher at ENSI (CRISTAL Lab), where I work on detecting known and zero-day attacks in Cloud of Things systems. I like problems where data, AI and real business constraints meet.",
+    "portraitAlt": "Wael Ghazel, PhD researcher in AI security",
+    "text": "I'm an IT Business Analyst and AI engineer working on enterprise document systems. At NeoLedge I turn business needs into working automation: OCR and LLM pipelines that read and classify documents, C# tools, API integrations and BI dashboards, for large French organizations. In parallel I'm a PhD researcher at ENSI (CRISTAL Lab), where I work on detecting known and zero-day attacks in Cloud of Things systems. I like problems where data, AI and real business constraints meet. I publish as Med Wael Ghazel; my full name is Mohammed Wael Ghazel.",
     "tiles": [
       {
         "label": "Research",
@@ -143,8 +144,8 @@
         "value": "IT Business Analyst (full time) and PhD researcher"
       },
       {
-        "label": "Looking for",
-        "value": "Data & AI engineering roles, funded PhD positions"
+        "label": "Get in touch about",
+        "value": "Applied AI, data engineering or AI security research"
       }
     ]
   },
@@ -251,6 +252,8 @@
         "linkKind": "",
         "icon": "doc",
         "slug": "document-ai",
+        "metaTitle": "Document AI: OCR and LLM data extraction",
+        "metaDescription": "OCR and LLM pipelines that extract, classify and index business documents inside enterprise ECM workflows, with C# tools and API integrations.",
         "year": "2023 – present",
         "context": "An enterprise ECM platform processes high volumes of business documents for large French organizations in banking, rail and public transport. Every document has to be read, classified and indexed before it can enter a workflow.",
         "problem": "Indexing unstructured documents by hand is slow and error-prone, and it does not scale with volume. Fixed templates break as soon as a layout changes.",
@@ -283,6 +286,8 @@
         "linkKind": "",
         "icon": "shield",
         "slug": "ae-rae",
+        "metaTitle": "AE-RAE: zero-day attack detection in Cloud of Things",
+        "metaDescription": "AE-RAE combines autoencoders and reinforced autoencoders to detect known and zero-day attacks in Cloud of Things systems. Published at CDVE 2026 (Springer LNCS).",
         "year": "2025 – 2026",
         "context": "Cloud of Things systems connect large numbers of heterogeneous IoT devices to cloud services, which widens the attack surface.",
         "problem": "Signature-based intrusion detection only recognizes attacks it has already seen. Zero-day attacks pass through unnoticed.",
@@ -315,6 +320,8 @@
         "linkKind": "github",
         "icon": "cv",
         "slug": "talentparse",
+        "metaTitle": "TalentParse: AI CV parsing with OCR and Gemma 3",
+        "metaDescription": "Web app that reads CVs with OCR, extracts key information with Gemma 3 running locally on Ollama, then scores and ranks candidates.",
         "year": "Personal project",
         "context": "Recruiters spend a lot of time reading CVs that come in many formats, often as scanned PDFs.",
         "problem": "Pulling the same key information out of every CV and comparing candidates fairly is repetitive manual work.",
@@ -347,6 +354,8 @@
         "linkKind": "",
         "icon": "bi",
         "slug": "workflow-bi-dashboards",
+        "metaTitle": "Power BI dashboards for document workflows",
+        "metaDescription": "Power BI dashboards that track document flows, workflow performance and system usage for clients of an enterprise ECM platform, with SQL data preparation.",
         "year": "2023 – present",
         "context": "Large corporate clients of an enterprise ECM platform need to see how their document workflows perform day to day.",
         "problem": "Without dashboards, teams had no shared view of document flows, bottlenecks or system usage.",
@@ -379,6 +388,8 @@
         "linkKind": "",
         "icon": "dw",
         "slug": "data-warehouse-bi-platform",
+        "metaTitle": "Data warehouse and BI platform with Python ETL",
+        "metaDescription": "Data warehouse centralizing several project management tools, with Python ETL pipelines, BI dashboards on profitability and progress, and a Django platform.",
         "year": "2022 (internship)",
         "context": "MEDIANET, a digital services company in Tunisia, ran its projects across several project management systems.",
         "problem": "Project data was spread across tools, so performance and profitability could not be followed in one place.",
@@ -411,6 +422,8 @@
         "linkKind": "",
         "icon": "agents",
         "slug": "multi-agent-security",
+        "metaTitle": "Multi-agent security for Cloud of Things",
+        "metaDescription": "Immune-inspired multi-agent security architecture for Cloud of Things: agents build on the AE-RAE model and coordinate to reach a shared decision.",
         "year": "Ongoing",
         "context": "A single detection model sees only part of a distributed Cloud of Things system.",
         "problem": "Security needs to adapt across many devices and edges, and must keep working when some components are wrong or compromised.",

@@ -1,6 +1,6 @@
 {
   "ui": {
-    "badge": "Ouvert à de nouvelles opportunités",
+    "badge": "Échangeons",
     "downloadCv": "Télécharger mon CV",
     "contactMe": "Me contacter",
     "seePublication": "Voir la publication",
@@ -128,7 +128,8 @@
   },
   "about": {
     "title": "À propos",
-    "text": "Je suis IT Business Analyst et ingénieur IA, spécialisé dans les systèmes documentaires d’entreprise. Chez NeoLedge, je transforme des besoins métier en automatisations concrètes : pipelines OCR et LLM qui lisent et classent les documents, outils C#, intégrations API et tableaux de bord BI, pour de grandes organisations françaises. En parallèle, je suis doctorant à l’ENSI (laboratoire CRISTAL), où je travaille sur la détection d’attaques connues et zero-day dans les systèmes Cloud of Things. J’aime les problèmes où se rencontrent la donnée, l’IA et les contraintes métier réelles.",
+    "portraitAlt": "Wael Ghazel, doctorant en sécurité par l’IA",
+    "text": "Je suis IT Business Analyst et ingénieur IA, spécialisé dans les systèmes documentaires d’entreprise. Chez NeoLedge, je transforme des besoins métier en automatisations concrètes : pipelines OCR et LLM qui lisent et classent les documents, outils C#, intégrations API et tableaux de bord BI, pour de grandes organisations françaises. En parallèle, je suis doctorant à l’ENSI (laboratoire CRISTAL), où je travaille sur la détection d’attaques connues et zero-day dans les systèmes Cloud of Things. J’aime les problèmes où se rencontrent la donnée, l’IA et les contraintes métier réelles. Je publie sous le nom de Med Wael Ghazel ; mon nom complet est Mohammed Wael Ghazel.",
     "tiles": [
       {
         "label": "Recherche",
@@ -143,8 +144,8 @@
         "value": "IT Business Analyst à temps plein et doctorant"
       },
       {
-        "label": "Ce que je recherche",
-        "value": "Postes d’ingénieur Data & IA, doctorats financés"
+        "label": "Parlons de",
+        "value": "IA appliquée, data engineering ou recherche en sécurité par l’IA"
       }
     ]
   },
@@ -250,6 +251,8 @@
         "linkKind": "",
         "icon": "doc",
         "slug": "document-ai",
+        "metaTitle": "IA documentaire : extraction de données OCR et LLM",
+        "metaDescription": "Pipelines OCR et LLM qui extraient, classent et indexent des documents métier dans les workflows ECM d’entreprise, avec outils C# et intégrations API.",
         "year": "2023 – aujourd’hui",
         "context": "Une plateforme ECM d’entreprise traite de forts volumes de documents métier pour de grandes organisations françaises de la banque, du ferroviaire et des transports publics. Chaque document doit être lu, classé et indexé avant d’entrer dans un workflow.",
         "problem": "L’indexation manuelle de documents non structurés est lente, source d’erreurs et ne suit pas les volumes. Les modèles fixes cassent dès que la mise en page change.",
@@ -282,6 +285,8 @@
         "linkKind": "",
         "icon": "shield",
         "slug": "ae-rae",
+        "metaTitle": "AE-RAE : détection d’attaques zero-day en Cloud of Things",
+        "metaDescription": "AE-RAE combine autoencodeurs et autoencodeurs renforcés pour détecter les attaques connues et zero-day en Cloud of Things. Publié à CDVE 2026 (Springer LNCS).",
         "year": "2025 – 2026",
         "context": "Les systèmes Cloud of Things relient un grand nombre d’objets connectés hétérogènes à des services cloud, ce qui élargit la surface d’attaque.",
         "problem": "La détection d’intrusion par signatures ne reconnaît que les attaques déjà connues. Les attaques zero-day passent inaperçues.",
@@ -314,6 +319,8 @@
         "linkKind": "github",
         "icon": "cv",
         "slug": "talentparse",
+        "metaTitle": "TalentParse : analyse de CV par IA avec OCR et Gemma 3",
+        "metaDescription": "Application web qui lit les CV avec l’OCR, extrait les informations clés avec Gemma 3 en local via Ollama, puis évalue et classe les candidats.",
         "year": "Projet personnel",
         "context": "Les recruteurs passent beaucoup de temps à lire des CV aux formats très variés, souvent des PDF scannés.",
         "problem": "Extraire les mêmes informations clés de chaque CV et comparer les candidats équitablement est un travail manuel répétitif.",
@@ -346,6 +353,8 @@
         "linkKind": "",
         "icon": "bi",
         "slug": "workflow-bi-dashboards",
+        "metaTitle": "Tableaux de bord Power BI pour workflows documentaires",
+        "metaDescription": "Tableaux de bord Power BI qui suivent les flux documentaires, la performance des workflows et l’utilisation d’une plateforme ECM, avec préparation des données SQL.",
         "year": "2023 – aujourd’hui",
         "context": "Les grands clients d’une plateforme ECM d’entreprise doivent suivre au quotidien la performance de leurs workflows documentaires.",
         "problem": "Sans tableaux de bord, les équipes n’avaient pas de vue commune sur les flux documentaires, les goulots d’étranglement ou l’utilisation du système.",
@@ -378,6 +387,8 @@
         "linkKind": "",
         "icon": "dw",
         "slug": "data-warehouse-bi-platform",
+        "metaTitle": "Data warehouse et plateforme BI avec ETL Python",
+        "metaDescription": "Data warehouse centralisant plusieurs outils de gestion de projets : pipelines ETL Python, tableaux de bord BI sur la rentabilité et plateforme Django.",
         "year": "2022 (stage)",
         "context": "MEDIANET, société de services numériques en Tunisie, gérait ses projets dans plusieurs outils de gestion de projets.",
         "problem": "Les données projet étaient dispersées entre les outils : impossible de suivre la performance et la rentabilité au même endroit.",
@@ -410,6 +421,8 @@
         "linkKind": "",
         "icon": "agents",
         "slug": "multi-agent-security",
+        "metaTitle": "Sécurité multi-agents pour le Cloud of Things",
+        "metaDescription": "Architecture de sécurité multi-agents inspirée du système immunitaire pour le Cloud of Things : des agents basés sur AE-RAE se coordonnent pour décider ensemble.",
         "year": "En cours",
         "context": "Un modèle de détection unique ne voit qu’une partie d’un système Cloud of Things distribué.",
         "problem": "La sécurité doit s’adapter sur de nombreux équipements et nœuds edge, et continuer à fonctionner quand certains composants se trompent ou sont compromis.",

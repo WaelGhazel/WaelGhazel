@@ -71,7 +71,7 @@ async function checkNoPrivateLeak() {
 }
 
 const ssr = await import(pathToFileURL(join(ssrDir, 'entry-server.js')).href);
-const { render, allRoutes, getMeta, alternatePaths, absoluteUrl, CONTENT, SITE } = ssr;
+const { render, allRoutes, getMeta, alternatePaths, absoluteUrl, PORTRAIT_URL, CONTENT, SITE } = ssr;
 
 const missing = checkFrench(CONTENT.en, CONTENT.fr);
 if (missing.length) {
@@ -139,18 +139,23 @@ const urls = routes
   .filter(p => !p.includes('/vault/'))
   .map(p => {
     const alt = alternatePaths(p);
+    // The portrait is on the home page only.
+    const image = alt.en !== '/' ? '' : `
+    <image:image>
+      <image:loc>${PORTRAIT_URL}</image:loc>
+    </image:image>`;
     return `  <url>
     <loc>${absoluteUrl(p)}</loc>
     <lastmod>${today}</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="${absoluteUrl(alt.en)}"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="${absoluteUrl(alt.fr)}"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="${absoluteUrl(alt.fr)}"/>${image}
   </url>`;
   })
   .join('\n');
 await writeFile(
   join(dist, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${urls}
 </urlset>
 `,

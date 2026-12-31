@@ -100,10 +100,10 @@ export default function Home() {
           <div className="group relative w-full max-w-[280px] self-start">
             <div className="no-print absolute -inset-1 rounded-2xl bg-gradient-to-r from-accent to-orange-400 opacity-20 blur-md transition duration-500 group-hover:opacity-40"></div>
             <picture>
-              <source srcSet={asset('profile.webp')} type="image/webp" />
+              <source srcSet={asset('wael-ghazel.webp')} type="image/webp" />
               <img
-                src={asset('profile.jpg')}
-                alt="Portrait of Wael Ghazel"
+                src={asset('wael-ghazel.jpg')}
+                alt={c.about.portraitAlt}
                 width={280}
                 height={280}
                 loading="lazy"
