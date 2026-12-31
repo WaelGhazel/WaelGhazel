@@ -1,36 +1,16 @@
-### Hi there, I'm Wael - AI Researcher, Data Scientist & Software Developer 🚀
+### Hi, I'm Wael
 
-- 🔭 I research and build AI systems, from AutoEncoders for cybersecurity to reinforcement learning for trading  
-- 🌱 I’m currently diving deeper into deep learning, reinforcement learning, and real-time intelligent systems  
-- 👯 I’m looking to grow my portfolio by building innovative projects and exploring open-source collaborations  
-- ⚡ Fun fact: I get inspired to learn and create when facing tough challenges  
+I'm a PhD researcher in AI security at CRISTAL Lab (ENSI, University of Manouba) and an IT Business Analyst at NeoLedge.
 
-### Contact me:
+**Research:** detecting known and zero-day attacks in Cloud of Things systems. My first paper, AE-RAE, was published at CDVE 2026 (Springer LNCS).
 
-<p align="left">
-<a href="https://www.linkedin.com/in/wael-ghazel/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" alt="Wael | LinkedIn" height="30" width="30"/></a>
-<a href="https://www.instagram.com/wael_ghazel/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" alt="Wael | Instagram" height="30" width="30"/></a>
-</p>
+**At work:** OCR and LLM document automation, data pipelines and BI for large organizations.
 
-### Languages & Tools:
+**Selected work**
+- [AE-RAE: zero-day attack detection](https://doi.org/10.1007/978-3-032-37966-5_8) (paper)
+- [What should a security AI do when it isn't sure?](https://medium.com/@mohammedwael.ghazel/what-should-a-security-ai-do-when-it-isnt-sure-c5d89e2d50d9) (2-minute read)
+- [TalentParse](https://github.com/WaelGhazel/TalentParse): reads CVs with OCR and a local LLM, then scores them against a role
 
-<p align="left">
-<img align="center" alt="Python" width="30px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" />
-<img align="center" alt="R" width="30px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/r/r.png" />
-<img align="center" alt="PyTorch" width="30px" src="https://raw.githubusercontent.com/github/explore/main/topics/pytorch/pytorch.png" />
-<img align="center" alt="TensorFlow" width="30px" src="https://raw.githubusercontent.com/github/explore/main/topics/tensorflow/tensorflow.png" />
-<img align="center" alt="React" width="30px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" />
-<img align="center" alt="C#" width="30px" src="https://raw.githubusercontent.com/github/explore/main/topics/csharp/csharp.png" />
-<img align="center" alt="SQL" width="30px" src="https://raw.githubusercontent.com/github/explore/main/topics/database/database.png" />
-</p>
+**Tools:** Python, PyTorch, TensorFlow, SQL, C#, Power BI, Azure Data Factory
 
-<br /><br />
-
----
-<div align="center">
-
-## [![Wael's GitHub stats](https://github-readme-stats.vercel.app/api?username=WaelGhazel&theme=dracula&hide=prs,issues,contribs)](https://github.com/WaelGhazel/WaelGhazel)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=WaelGhazel&layout=compact&theme=dracula)](https://github.com/WaelGhazel/WaelGhazel)
-
-</div>
+[Website](https://waelghazel.github.io/WaelGhazel/) · [LinkedIn](https://www.linkedin.com/in/wael-ghazel/) · [Google Scholar](https://scholar.google.com/citations?user=kkKisq0AAAAJ) · [ORCID](https://orcid.org/0009-0002-4428-268X) · [Medium](https://medium.com/@mohammedwael.ghazel)
